@@ -1,6 +1,6 @@
 # dataset-european-royalty
 
-[relationship-visualizer](https://github.com/izanmaacv/relationship-visualizer) 用のデータです。1485〜1558年のイングランド、フランス、スペイン、ハプスブルク家の32人を、1年刻みで収録しています。
+[相関図ビューアー](https://github.com/izanmaacv/relationship-visualizer) 用のデータです。1485〜1558年のイングランド、フランス、スペイン、ハプスブルク家の32人を、1年刻みで収録しています。
 
 ## 見る・使う
 
