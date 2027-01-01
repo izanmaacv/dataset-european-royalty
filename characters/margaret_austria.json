@@ -1,0 +1,86 @@
+{
+  "id": "margaret_austria",
+  "appear_at": "1485",
+  "birth": { "at": "1480-01-10" },
+  "states": [
+    {
+      "name": { "ja": "マルグリット・ドートリッシュ", "en": "Margaret of Austria" },
+      "title": { "ja": "オーストリア大公女", "en": "Archduchess of Austria" },
+      "rank": "royal",
+      "status": "alive",
+      "summary": {
+        "ja": "マクシミリアン1世の娘。フランス王シャルル8世の婚約者として、フランスで育てられる。",
+        "en": "Daughter of Maximilian I, raised in France as the betrothed of King Charles VIII."
+      },
+      "external_links": [
+        {
+          "label": { "ja": "Wikipedia", "en": "Wikipedia" },
+          "url": {
+            "ja": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%83%AB%E3%82%B0%E3%83%AA%E3%83%83%E3%83%88%E3%83%BB%E3%83%89%E3%83%BC%E3%83%88%E3%83%AA%E3%83%83%E3%82%B7%E3%83%A5",
+            "en": "https://en.wikipedia.org/wiki/Margaret_of_Austria,_Duchess_of_Savoy"
+          }
+        },
+        {
+          "label": { "ja": "Wikidata", "en": "Wikidata" },
+          "url": { "ja": "https://www.wikidata.org/wiki/Q157100", "en": "https://www.wikidata.org/wiki/Q157100" }
+        }
+      ]
+    },
+    {
+      "from": "1491-12-06",
+      "summary": {
+        "ja": "シャルル8世がアンヌ・ド・ブルターニュと結婚し、婚約を破棄された。その後もフランスにとどめられる。",
+        "en": "Cast aside when Charles VIII married Anne of Brittany, but kept in France."
+      }
+    },
+    {
+      "from": "1493-06",
+      "summary": {
+        "ja": "サンリス条約の後、ハプスブルク家に戻った。",
+        "en": "Returned home after the Treaty of Senlis."
+      }
+    },
+    {
+      "from": "1497",
+      "summary": { "ja": "スペイン王太子フアンと結婚したが、半年で死別した。", "en": "Married John, heir of Spain, who died six months later." }
+    },
+    {
+      "from": "1501",
+      "title": { "ja": "サヴォイア公妃", "en": "Duchess of Savoy" },
+      "rank": "consort",
+      "summary": { "ja": "サヴォイア公フィリベルト2世と再婚した。", "en": "Remarried, to Philibert II, Duke of Savoy." }
+    },
+    {
+      "from": "1507",
+      "title": { "ja": "ネーデルラント総督", "en": "Governor of the Netherlands" },
+      "rank": "royal",
+      "summary": {
+        "ja": "父に任され、甥のカールを育てながらネーデルラントを治める。",
+        "en": "Governs the Netherlands for her father while raising her nephew Charles."
+      }
+    },
+    {
+      "from": "1515",
+      "title": { "ja": "サヴォイア公太后", "en": "Dowager Duchess of Savoy" },
+      "summary": { "ja": "カールが自ら治め始め、総督を退いた。", "en": "Stepped down as governor when Charles began to rule for himself." }
+    },
+    {
+      "from": "1519",
+      "title": { "ja": "ネーデルラント総督", "en": "Governor of the Netherlands" },
+      "summary": { "ja": "カールに再び総督を任された。", "en": "Reappointed as governor by Charles." }
+    },
+    {
+      "from": "1529-08-05",
+      "summary": {
+        "ja": "フランソワ1世の母ルイーズと交渉し、「貴婦人の和約」（カンブレーの和約）をまとめた。",
+        "en": "Negotiated the Ladies' Peace of Cambrai with Francis I's mother, Louise."
+      }
+    },
+    { "from": "1530-12-01", "status": "dead", "summary": {"ja": "50歳で死去。", "en": "Died aged 50."} }
+  ],
+  "relations": [
+    { "type": "child_of", "target": "maximilian_i", "kind": "biological" },
+    { "type": "serves", "target": "maximilian_i", "from": "1507", "to": "1514" },
+    { "type": "serves", "target": "charles_v", "from": "1519", "to": "1530-12-01" }
+  ]
+}

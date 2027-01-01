@@ -1,0 +1,76 @@
+{
+  "id": "catherine_aragon",
+  "appear_at": "1485-12-16",
+  "birth": { "at": "1485-12-16" },
+  "states": [
+    {
+      "from": "1485-12-16",
+      "name": { "ja": "キャサリン・オブ・アラゴン", "en": "Catherine of Aragon" },
+      "title": { "ja": "スペイン王女", "en": "Infanta of Spain" },
+      "rank": "royal",
+      "status": "alive",
+      "summary": { "ja": "フェルナンド2世とイサベル1世の末娘。", "en": "Youngest daughter of Ferdinand II and Isabella I." },
+      "external_links": [
+        {
+          "label": { "ja": "Wikipedia", "en": "Wikipedia" },
+          "url": {
+            "ja": "https://ja.wikipedia.org/wiki/%E3%82%AD%E3%83%A3%E3%82%B5%E3%83%AA%E3%83%B3%E3%83%BB%E3%82%AA%E3%83%96%E3%83%BB%E3%82%A2%E3%83%A9%E3%82%B4%E3%83%B3",
+            "en": "https://en.wikipedia.org/wiki/Catherine_of_Aragon"
+          }
+        },
+        {
+          "label": { "ja": "Wikidata", "en": "Wikidata" },
+          "url": { "ja": "https://www.wikidata.org/wiki/Q162819", "en": "https://www.wikidata.org/wiki/Q162819" }
+        }
+      ]
+    },
+    {
+      "from": "1501-11-14",
+      "title": { "ja": "プリンセス・オブ・ウェールズ", "en": "Princess of Wales" },
+      "summary": { "ja": "イングランドの王太子アーサーと結婚した。", "en": "Married Arthur, heir to the English throne." }
+    },
+    {
+      "from": "1502-04-02",
+      "title": { "ja": "前王太子妃", "en": "Dowager Princess of Wales" },
+      "summary": { "ja": "アーサーを亡くし、イングランドに残った。", "en": "Remained in England after Arthur's death." }
+    },
+    {
+      "from": "1509-06-11",
+      "title": { "ja": "イングランド王妃", "en": "Queen of England" },
+      "rank": "consort",
+      "summary": { "ja": "ヘンリー8世の最初の妃。", "en": "First wife of Henry VIII." }
+    },
+    {
+      "from": "1513",
+      "summary": {
+        "ja": "ヘンリー8世の最初の妃。王がフランスに出征した間、摂政を務めた。",
+        "en": "First wife of Henry VIII. Regent while he campaigned in France."
+      }
+    },
+    {
+      "from": "1531",
+      "summary": {
+        "ja": "宮廷から遠ざけられたが、結婚の無効を認めなかった。",
+        "en": "Sent away from court, she refused to accept that her marriage was invalid."
+      }
+    },
+    {
+      "from": "1533-05-23",
+      "title": { "ja": "前王太子妃（王妃の称号を失う）", "en": "Dowager Princess of Wales (stripped of the title of queen)" },
+      "rank": "royal",
+      "summary": { "ja": "結婚を無効とされ、王妃の称号を奪われた。", "en": "Her marriage was declared void and she lost the title of queen." }
+    },
+    { "from": "1536-01-07", "status": "dead", "summary": {"ja": "キンボルトン城で、50歳で死去。", "en": "Died aged 50 at Kimbolton Castle."} }
+  ],
+  "relations": [
+    { "type": "child_of", "target": "ferdinand_ii", "kind": "biological" },
+    { "type": "child_of", "target": "isabella_i", "kind": "biological" },
+    {
+      "type": "hostile",
+      "target": "anne_boleyn",
+      "label": { "ja": "王妃の座をめぐる対立", "en": "Rivals for the crown" },
+      "from": "1531",
+      "to": "1536-01-07"
+    }
+  ]
+}

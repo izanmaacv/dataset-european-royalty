@@ -1,0 +1,38 @@
+{
+  "id": "elizabeth_york",
+  "appear_at": "1485",
+  "birth": { "at": "1466-02-11" },
+  "states": [
+    {
+      "name": { "ja": "エリザベス・オブ・ヨーク", "en": "Elizabeth of York" },
+      "title": { "ja": "ヨーク家の王女", "en": "Princess of the House of York" },
+      "rank": "royal",
+      "status": "alive",
+      "summary": { "ja": "エドワード4世の長女。", "en": "Eldest daughter of Edward IV." },
+      "external_links": [
+        {
+          "label": { "ja": "Wikipedia", "en": "Wikipedia" },
+          "url": {
+            "ja": "https://ja.wikipedia.org/wiki/%E3%82%A8%E3%83%AA%E3%82%B6%E3%83%99%E3%82%B9%E3%83%BB%E3%82%AA%E3%83%96%E3%83%BB%E3%83%A8%E3%83%BC%E3%82%AF",
+            "en": "https://en.wikipedia.org/wiki/Elizabeth_of_York"
+          }
+        },
+        {
+          "label": { "ja": "Wikidata", "en": "Wikidata" },
+          "url": { "ja": "https://www.wikidata.org/wiki/Q207953", "en": "https://www.wikidata.org/wiki/Q207953" }
+        }
+      ]
+    },
+    {
+      "from": "1486-01-18",
+      "title": { "ja": "イングランド王妃", "en": "Queen of England" },
+      "rank": "consort",
+      "summary": {
+        "ja": "ヘンリー7世と結婚し、争っていたヨーク家とランカスター派を結びつけた。",
+        "en": "Her marriage to Henry VII united the rival Yorkist and Lancastrian claims."
+      }
+    },
+    { "from": "1503-02-11", "status": "dead", "summary": {"ja": "37歳の誕生日に死去。", "en": "Died on her 37th birthday."} }
+  ],
+  "relations": []
+}

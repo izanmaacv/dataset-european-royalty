@@ -1,0 +1,77 @@
+{
+  "id": "mary_i",
+  "appear_at": "1516-02-18",
+  "birth": { "at": "1516-02-18" },
+  "states": [
+    {
+      "from": "1516-02-18",
+      "name": { "ja": "メアリー1世", "en": "Mary I" },
+      "title": { "ja": "イングランド王女", "en": "Princess of England" },
+      "rank": "royal",
+      "status": "alive",
+      "summary": { "ja": "ヘンリー8世とキャサリン・オブ・アラゴンの娘。", "en": "Daughter of Henry VIII and Catherine of Aragon." },
+      "external_links": [
+        {
+          "label": { "ja": "Wikipedia", "en": "Wikipedia" },
+          "url": {
+            "ja": "https://ja.wikipedia.org/wiki/%E3%83%A1%E3%82%A2%E3%83%AA%E3%83%BC1%E4%B8%96_(%E3%82%A4%E3%83%B3%E3%82%B0%E3%83%A9%E3%83%B3%E3%83%89%E5%A5%B3%E7%8E%8B)",
+            "en": "https://en.wikipedia.org/wiki/Mary_I"
+          }
+        },
+        {
+          "label": { "ja": "Wikidata", "en": "Wikidata" },
+          "url": { "ja": "https://www.wikidata.org/wiki/Q82674", "en": "https://www.wikidata.org/wiki/Q82674" }
+        }
+      ]
+    },
+    {
+      "from": "1533-05-23",
+      "title": { "ja": "レディ・メアリー", "en": "Lady Mary" },
+      "summary": {
+        "ja": "両親の結婚が無効とされ、王位継承から外された。",
+        "en": "Barred from the succession when her parents' marriage was declared void."
+      }
+    },
+    {
+      "from": "1544",
+      "summary": {
+        "ja": "第三継承法で、エドワードに次ぐ王位継承順位に戻された。",
+        "en": "Restored to the succession after Edward by the Third Succession Act."
+      }
+    },
+    {
+      "from": "1553-07-19",
+      "title": { "ja": "イングランド女王", "en": "Queen of England" },
+      "rank": "sovereign",
+      "summary": {
+        "ja": "ジェーン・グレイを退けて即位し、カトリックの復活を進めた。",
+        "en": "Took the throne from Lady Jane Grey and set about restoring Catholicism."
+      }
+    },
+    { "from": "1554-07-25", "summary": {"ja": "スペインのフェリペと結婚した。", "en": "Married Philip of Spain."} },
+    {
+      "from": "1558-11-17",
+      "status": "dead",
+      "summary": {
+        "ja": "42歳で、子のないまま死去。異母妹のエリザベスが後を継いだ。",
+        "en": "Died childless aged 42. Her half-sister Elizabeth succeeded her."
+      }
+    }
+  ],
+  "relations": [
+    { "type": "child_of", "target": "henry_viii", "kind": "biological" },
+    { "type": "child_of", "target": "catherine_aragon", "kind": "biological" },
+    { "type": "child_of", "target": "catherine_parr", "kind": "step", "from": "1543-07-12" },
+    { "type": "engaged", "target": "charles_v", "from": "1522-06", "to": "1525" },
+    { "type": "hostile", "target": "anne_boleyn", "from": "1533", "to": "1536-05-19" },
+    {
+      "type": "hostile",
+      "target": "elizabeth_i",
+      "label": { "ja": "反乱への関与を疑う", "en": "Suspected of rebellion" },
+      "from": "1554-03",
+      "to": "1555-04"
+    },
+    { "type": "spouse", "target": "philip_ii", "from": "1554-07-25" },
+    { "type": "succeeds", "target": "edward_vi", "from": "1553-07-19" }
+  ]
+}

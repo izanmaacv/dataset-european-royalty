@@ -1,0 +1,49 @@
+{
+  "id": "catherine_parr",
+  "appear_at": "1512",
+  "birth": { "at": "1512" },
+  "states": [
+    {
+      "from": "1512",
+      "name": { "ja": "キャサリン・パー", "en": "Catherine Parr" },
+      "title": { "ja": "パー家の娘", "en": "Daughter of the Parr family" },
+      "rank": "noble",
+      "status": "alive",
+      "summary": { "ja": "騎士トマス・パーの娘。", "en": "Daughter of the knight Sir Thomas Parr." },
+      "external_links": [
+        {
+          "label": { "ja": "Wikipedia", "en": "Wikipedia" },
+          "url": {
+            "ja": "https://ja.wikipedia.org/wiki/%E3%82%AD%E3%83%A3%E3%82%B5%E3%83%AA%E3%83%B3%E3%83%BB%E3%83%91%E3%83%BC",
+            "en": "https://en.wikipedia.org/wiki/Catherine_Parr"
+          }
+        },
+        {
+          "label": { "ja": "Wikidata", "en": "Wikidata" },
+          "url": { "ja": "https://www.wikidata.org/wiki/Q192943", "en": "https://www.wikidata.org/wiki/Q192943" }
+        }
+      ]
+    },
+    {
+      "from": "1534",
+      "title": { "ja": "ラティマー男爵夫人", "en": "Lady Latimer" },
+      "summary": { "ja": "最初の夫を亡くし、ラティマー男爵と再婚した。", "en": "Widowed once, she married Lord Latimer." }
+    },
+    {
+      "from": "1543-07-12",
+      "title": { "ja": "イングランド王妃", "en": "Queen of England" },
+      "rank": "consort",
+      "summary": {
+        "ja": "ヘンリー8世の6人目の妃。王の3人の子と親しく、エリザベスとエドワードの教育にも関わった。",
+        "en": "Sixth wife of Henry VIII. Close to his three children and involved in educating Elizabeth and Edward."
+      }
+    },
+    {
+      "from": "1547-05",
+      "title": { "ja": "王太后、シーモア男爵夫人", "en": "Queen dowager, Lady Seymour" },
+      "summary": { "ja": "王の死後、トマス・シーモアと4度目の結婚をした。", "en": "Took Thomas Seymour as her fourth husband after the king's death." }
+    },
+    { "from": "1548-09-05", "status": "dead", "summary": {"ja": "36歳で死去。", "en": "Died aged 36."} }
+  ],
+  "relations": []
+}

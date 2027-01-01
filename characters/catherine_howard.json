@@ -1,0 +1,49 @@
+{
+  "id": "catherine_howard",
+  "appear_at": "1524~",
+  "birth": { "at": "1524~" },
+  "states": [
+    {
+      "from": "1524~",
+      "name": { "ja": "キャサリン・ハワード", "en": "Catherine Howard" },
+      "title": { "ja": "ハワード家の娘", "en": "Daughter of the Howard family" },
+      "rank": "noble",
+      "status": "alive",
+      "summary": { "ja": "ノーフォーク公の姪。アン・ブーリンのいとこにあたる。", "en": "Niece of the Duke of Norfolk and cousin of Anne Boleyn." },
+      "external_links": [
+        {
+          "label": { "ja": "Wikipedia", "en": "Wikipedia" },
+          "url": {
+            "ja": "https://ja.wikipedia.org/wiki/%E3%82%AD%E3%83%A3%E3%82%B5%E3%83%AA%E3%83%B3%E3%83%BB%E3%83%8F%E3%83%AF%E3%83%BC%E3%83%89",
+            "en": "https://en.wikipedia.org/wiki/Catherine_Howard"
+          }
+        },
+        {
+          "label": { "ja": "Wikidata", "en": "Wikidata" },
+          "url": { "ja": "https://www.wikidata.org/wiki/Q188926", "en": "https://www.wikidata.org/wiki/Q188926" }
+        }
+      ]
+    },
+    {
+      "from": "1540",
+      "title": { "ja": "王妃の侍女", "en": "Lady-in-waiting" },
+      "summary": { "ja": "4人目の王妃アンに仕え、ヘンリー8世の目に留まった。", "en": "Caught Henry VIII's eye while serving his fourth queen." }
+    },
+    {
+      "from": "1540-07-28",
+      "title": { "ja": "イングランド王妃", "en": "Queen of England" },
+      "rank": "consort",
+      "summary": { "ja": "ヘンリー8世の5人目の妃になった。", "en": "Became the fifth wife of Henry VIII." }
+    },
+    {
+      "from": "1541-11-23",
+      "title": { "ja": "前王妃", "en": "Former queen" },
+      "rank": "noble",
+      "summary": { "ja": "結婚前後の男性関係を疑われ、王妃の称号を失って幽閉された。", "en": "Lost the title of queen and was confined over alleged affairs." }
+    },
+    { "from": "1542-02-13", "status": "dead", "summary": {"ja": "反逆罪で処刑された。", "en": "Executed for treason."} }
+  ],
+  "relations": [
+    { "type": "serves", "target": "anne_cleves", "from": "1540", "to": "1540" }
+  ]
+}

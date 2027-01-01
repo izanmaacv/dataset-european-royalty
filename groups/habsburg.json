@@ -1,0 +1,33 @@
+{
+  "id": "habsburg",
+  "category": "house",
+  "appear_at": "1485",
+  "color": "#6d28d9",
+  "states": [
+    {
+      "name": { "ja": "ハプスブルク家", "en": "House of Habsburg" },
+      "status": "active",
+      "summary": { "ja": "オーストリアの大公家。", "en": "Archducal house of Austria." },
+      "external_links": [
+        {
+          "label": { "ja": "Wikipedia", "en": "Wikipedia" },
+          "url": {
+            "ja": "https://ja.wikipedia.org/wiki/%E3%83%8F%E3%83%97%E3%82%B9%E3%83%96%E3%83%AB%E3%82%AF%E5%AE%B6",
+            "en": "https://en.wikipedia.org/wiki/House_of_Habsburg"
+          }
+        }
+      ]
+    }
+  ],
+  "belongs_to": [],
+  "members": [
+    { "id": "maximilian_i", "to": "1519-01-12" },
+    { "id": "philip_i", "to": "1506-09-25" },
+    { "id": "margaret_austria", "to": "1530-12-01" },
+    { "id": "charles_v", "to": "1558-09-21" },
+    { "id": "eleanor_austria", "to": "1558-02" },
+    { "id": "ferdinand_i" },
+    { "id": "philip_ii" }
+  ],
+  "relations": []
+}

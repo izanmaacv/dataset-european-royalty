@@ -1,0 +1,40 @@
+{
+  "id": "isabella_portugal",
+  "appear_at": "1503-10-24",
+  "birth": { "at": "1503-10-24" },
+  "states": [
+    {
+      "from": "1503-10-24",
+      "name": { "ja": "イサベル・デ・ポルトゥガル", "en": "Isabella of Portugal" },
+      "title": { "ja": "ポルトガル王女", "en": "Infanta of Portugal" },
+      "rank": "royal",
+      "status": "alive",
+      "summary": { "ja": "ポルトガル王マヌエル1世の娘。", "en": "Daughter of Manuel I of Portugal." },
+      "external_links": [
+        {
+          "label": { "ja": "Wikipedia", "en": "Wikipedia" },
+          "url": {
+            "ja": "https://ja.wikipedia.org/wiki/%E3%82%A4%E3%82%B5%E3%83%99%E3%83%AB%E3%83%BB%E3%83%87%E3%83%BB%E3%83%9D%E3%83%AB%E3%83%88%E3%82%A5%E3%82%AC%E3%83%AB%E3%83%BB%E3%82%A4%E3%83%BB%E3%82%A2%E3%83%A9%E3%82%B4%E3%83%B3",
+            "en": "https://en.wikipedia.org/wiki/Isabella_of_Portugal"
+          }
+        },
+        {
+          "label": { "ja": "Wikidata", "en": "Wikidata" },
+          "url": { "ja": "https://www.wikidata.org/wiki/Q331575", "en": "https://www.wikidata.org/wiki/Q331575" }
+        }
+      ]
+    },
+    {
+      "from": "1526-03-11",
+      "title": { "ja": "神聖ローマ皇后、スペイン王妃", "en": "Holy Roman Empress and Queen of Spain" },
+      "rank": "consort",
+      "summary": { "ja": "いとこのカール5世と結婚した。", "en": "Married her cousin Charles V." }
+    },
+    {
+      "from": "1529",
+      "summary": { "ja": "カール5世が不在の間、摂政としてスペインを治める。", "en": "Governs Spain as regent during Charles V's absences." }
+    },
+    { "from": "1539-05-01", "status": "dead", "summary": {"ja": "35歳で死去。", "en": "Died aged 35."} }
+  ],
+  "relations": []
+}

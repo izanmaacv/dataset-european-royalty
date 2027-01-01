@@ -1,0 +1,30 @@
+{
+  "id": "trastamara",
+  "category": "house",
+  "appear_at": "1485",
+  "color": "#b45309",
+  "states": [
+    {
+      "name": { "ja": "トラスタマラ家", "en": "House of Trastámara" },
+      "status": "active",
+      "summary": { "ja": "カスティーリャとアラゴンの王家。", "en": "Royal house of Castile and Aragon." },
+      "external_links": [
+        {
+          "label": { "ja": "Wikipedia", "en": "Wikipedia" },
+          "url": {
+            "ja": "https://ja.wikipedia.org/wiki/%E3%83%88%E3%83%A9%E3%82%B9%E3%82%BF%E3%83%9E%E3%83%A9%E5%AE%B6",
+            "en": "https://en.wikipedia.org/wiki/House_of_Trast%C3%A1mara"
+          }
+        }
+      ]
+    }
+  ],
+  "belongs_to": [],
+  "members": [
+    { "id": "ferdinand_ii", "to": "1516-01-23" },
+    { "id": "isabella_i", "to": "1504-11-26" },
+    { "id": "joanna_castile", "to": "1555-04-12" },
+    { "id": "catherine_aragon", "to": "1536-01-07" }
+  ],
+  "relations": []
+}

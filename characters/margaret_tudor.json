@@ -1,0 +1,51 @@
+{
+  "id": "margaret_tudor",
+  "appear_at": "1489-11-28",
+  "birth": { "at": "1489-11-28" },
+  "states": [
+    {
+      "from": "1489-11-28",
+      "name": { "ja": "マーガレット・テューダー", "en": "Margaret Tudor" },
+      "title": { "ja": "イングランド王女", "en": "Princess of England" },
+      "rank": "royal",
+      "status": "alive",
+      "summary": { "ja": "ヘンリー7世の長女。", "en": "Eldest daughter of Henry VII." },
+      "external_links": [
+        {
+          "label": { "ja": "Wikipedia", "en": "Wikipedia" },
+          "url": {
+            "ja": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%83%BC%E3%82%AC%E3%83%AC%E3%83%83%E3%83%88%E3%83%BB%E3%83%86%E3%83%A5%E3%83%BC%E3%83%80%E3%83%BC",
+            "en": "https://en.wikipedia.org/wiki/Margaret_Tudor"
+          }
+        },
+        {
+          "label": { "ja": "Wikidata", "en": "Wikidata" },
+          "url": { "ja": "https://www.wikidata.org/wiki/Q523140", "en": "https://www.wikidata.org/wiki/Q523140" }
+        }
+      ]
+    },
+    {
+      "from": "1503-08-08",
+      "title": { "ja": "スコットランド王妃", "en": "Queen of Scots" },
+      "rank": "consort",
+      "summary": { "ja": "スコットランド王ジェームズ4世と結婚した。", "en": "Married James IV, King of Scots." }
+    },
+    {
+      "from": "1513-09-09",
+      "title": { "ja": "スコットランド王太后", "en": "Queen dowager of Scotland" },
+      "summary": {
+        "ja": "フロドゥンの戦いで夫が戦死し、幼いジェームズ5世の摂政になった。",
+        "en": "Became regent for the infant James V after her husband was killed at Flodden."
+      }
+    },
+    {
+      "from": "1514-08-04",
+      "summary": { "ja": "アンガス伯と再婚し、やがて摂政の地位を失う。", "en": "Remarried, to the Earl of Angus, and went on to lose the regency." }
+    },
+    { "from": "1541-10-18", "status": "dead", "summary": {"ja": "51歳で死去。", "en": "Died aged 51."} }
+  ],
+  "relations": [
+    { "type": "child_of", "target": "henry_vii", "kind": "biological" },
+    { "type": "child_of", "target": "elizabeth_york", "kind": "biological" }
+  ]
+}

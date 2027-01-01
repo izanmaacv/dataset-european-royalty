@@ -1,0 +1,57 @@
+{
+  "id": "francis_i",
+  "appear_at": "1494-09-12",
+  "birth": { "at": "1494-09-12" },
+  "states": [
+    {
+      "from": "1494-09-12",
+      "name": { "ja": "フランソワ1世", "en": "Francis I" },
+      "title": { "ja": "アングレーム伯家の嫡男", "en": "Heir of the Counts of Angoulême" },
+      "rank": "royal",
+      "status": "alive",
+      "summary": { "ja": "フランス王家の分家の生まれ。", "en": "Born to a junior branch of the French royal house." },
+      "external_links": [
+        {
+          "label": { "ja": "Wikipedia", "en": "Wikipedia" },
+          "url": {
+            "ja": "https://ja.wikipedia.org/wiki/%E3%83%95%E3%83%A9%E3%83%B3%E3%82%BD%E3%83%AF1%E4%B8%96_(%E3%83%95%E3%83%A9%E3%83%B3%E3%82%B9%E7%8E%8B)",
+            "en": "https://en.wikipedia.org/wiki/Francis_I_of_France"
+          }
+        },
+        {
+          "label": { "ja": "Wikidata", "en": "Wikidata" },
+          "url": { "ja": "https://www.wikidata.org/wiki/Q129857", "en": "https://www.wikidata.org/wiki/Q129857" }
+        }
+      ]
+    },
+    {
+      "from": "1514-05-18",
+      "title": { "ja": "王位の推定継承者", "en": "Heir presumptive of France" },
+      "summary": { "ja": "ルイ12世の娘クロードと結婚した。", "en": "Married Louis XII's daughter Claude." }
+    },
+    {
+      "from": "1515-01-01",
+      "title": { "ja": "フランス王", "en": "King of France" },
+      "rank": "sovereign",
+      "summary": { "ja": "義父ルイ12世に男子がなく、王位を継いだ。", "en": "Succeeded his father-in-law Louis XII, who left no son." }
+    },
+    {
+      "from": "1519-06-28",
+      "summary": { "ja": "皇帝選挙でカールに敗れ、以後の長い対立が始まった。", "en": "Lost the imperial election to Charles, beginning a long rivalry." }
+    },
+    { "from": "1525-02-24", "summary": {"ja": "パヴィアの戦いで敗れて捕虜になった。", "en": "Defeated and captured at the Battle of Pavia."} },
+    {
+      "from": "1526-03",
+      "summary": {
+        "ja": "2人の息子を人質に出して釈放され、カールとの戦争を再開した。",
+        "en": "Freed in exchange for two of his sons as hostages, he resumed war with Charles."
+      }
+    },
+    { "from": "1529-08-05", "summary": {"ja": "カンブレーの和約で、カールと講和した。", "en": "Made peace with Charles at Cambrai."} },
+    { "from": "1536", "summary": {"ja": "ミラノをめぐって、カールとの戦争を再開した。", "en": "Went to war with Charles again over Milan."} },
+    { "from": "1547-03-31", "status": "dead", "summary": {"ja": "52歳で死去。", "en": "Died aged 52."} }
+  ],
+  "relations": [
+    { "type": "succeeds", "target": "louis_xii", "from": "1515-01-01" }
+  ]
+}

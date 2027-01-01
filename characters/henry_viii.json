@@ -1,0 +1,77 @@
+{
+  "id": "henry_viii",
+  "appear_at": "1491-06-28",
+  "birth": { "at": "1491-06-28" },
+  "states": [
+    {
+      "from": "1491-06-28",
+      "name": { "ja": "ヘンリー8世", "en": "Henry VIII" },
+      "title": { "ja": "イングランド王子", "en": "Prince of England" },
+      "rank": "royal",
+      "status": "alive",
+      "summary": { "ja": "ヘンリー7世の次男。", "en": "Second son of Henry VII." },
+      "external_links": [
+        {
+          "label": { "ja": "Wikipedia", "en": "Wikipedia" },
+          "url": {
+            "ja": "https://ja.wikipedia.org/wiki/%E3%83%98%E3%83%B3%E3%83%AA%E3%83%BC8%E4%B8%96_(%E3%82%A4%E3%83%B3%E3%82%B0%E3%83%A9%E3%83%B3%E3%83%89%E7%8E%8B)",
+            "en": "https://en.wikipedia.org/wiki/Henry_VIII"
+          }
+        },
+        {
+          "label": { "ja": "Wikidata", "en": "Wikidata" },
+          "url": { "ja": "https://www.wikidata.org/wiki/Q38370", "en": "https://www.wikidata.org/wiki/Q38370" }
+        }
+      ]
+    },
+    {
+      "from": "1502-04-02",
+      "title": { "ja": "イングランド王太子", "en": "Heir to the English throne" },
+      "summary": { "ja": "兄アーサーの死で王位継承者になった。", "en": "Became heir on the death of his brother Arthur." }
+    },
+    {
+      "from": "1509-04-21",
+      "title": { "ja": "イングランド王", "en": "King of England" },
+      "rank": "sovereign",
+      "summary": { "ja": "17歳で即位し、兄の妻だったキャサリンと結婚した。", "en": "Crowned at 17, he married his brother's widow Catherine." }
+    },
+    {
+      "from": "1533-01-25",
+      "summary": {
+        "ja": "キャサリンとの結婚を無効とし、アン・ブーリンを王妃にした。ローマ教会との決裂へ進む。",
+        "en": "Set aside Catherine for Anne Boleyn, moving towards a break with Rome."
+      }
+    },
+    {
+      "from": "1534-11",
+      "title": { "ja": "イングランド王、イングランド国教会の首長", "en": "King of England, Supreme Head of the Church of England" },
+      "summary": { "ja": "国王至上法で、イングランド国教会の首長になった。", "en": "Became head of the Church of England under the Act of Supremacy." }
+    },
+    {
+      "from": "1540-07-28",
+      "summary": {
+        "ja": "4人目の妃との結婚を無効とし、同じ月に5人目の妃を迎えた。",
+        "en": "Had his fourth marriage annulled and took a fifth wife the same month."
+      }
+    },
+    { "from": "1543-07-12", "summary": {"ja": "6人目の妃キャサリン・パーを迎えた。", "en": "Married his sixth wife, Catherine Parr."} },
+    {
+      "from": "1547-01-28",
+      "status": "dead",
+      "summary": { "ja": "55歳で死去。9歳のエドワードが後を継いだ。", "en": "Died aged 55. Nine-year-old Edward succeeded him." }
+    }
+  ],
+  "relations": [
+    { "type": "child_of", "target": "henry_vii", "kind": "biological" },
+    { "type": "child_of", "target": "elizabeth_york", "kind": "biological" },
+    { "type": "engaged", "target": "catherine_aragon", "from": "1503-06-23", "to": "1509-06-10" },
+    { "type": "spouse", "target": "catherine_aragon", "from": "1509-06-11", "to": "1533-05-23" },
+    { "type": "lover", "target": "anne_boleyn", "from": "1526~", "to": "1533-01-24" },
+    { "type": "spouse", "target": "anne_boleyn", "from": "1533-01-25", "to": "1536-05-17" },
+    { "type": "spouse", "target": "jane_seymour", "from": "1536-05-30" },
+    { "type": "spouse", "target": "anne_cleves", "from": "1540-01-06", "to": "1540" },
+    { "type": "spouse", "target": "catherine_howard", "from": "1540-07-28" },
+    { "type": "spouse", "target": "catherine_parr", "from": "1543-07-12" },
+    { "type": "succeeds", "target": "henry_vii", "from": "1509-04-21" }
+  ]
+}

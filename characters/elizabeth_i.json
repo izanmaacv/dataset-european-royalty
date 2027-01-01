@@ -1,0 +1,59 @@
+{
+  "id": "elizabeth_i",
+  "appear_at": "1533-09-07",
+  "birth": { "at": "1533-09-07" },
+  "states": [
+    {
+      "from": "1533-09-07",
+      "name": { "ja": "エリザベス1世", "en": "Elizabeth I" },
+      "title": { "ja": "イングランド王女", "en": "Princess of England" },
+      "rank": "royal",
+      "status": "alive",
+      "summary": { "ja": "ヘンリー8世とアン・ブーリンの娘。", "en": "Daughter of Henry VIII and Anne Boleyn." },
+      "external_links": [
+        {
+          "label": { "ja": "Wikipedia", "en": "Wikipedia" },
+          "url": {
+            "ja": "https://ja.wikipedia.org/wiki/%E3%82%A8%E3%83%AA%E3%82%B6%E3%83%99%E3%82%B91%E4%B8%96_(%E3%82%A4%E3%83%B3%E3%82%B0%E3%83%A9%E3%83%B3%E3%83%89%E5%A5%B3%E7%8E%8B)",
+            "en": "https://en.wikipedia.org/wiki/Elizabeth_I"
+          }
+        },
+        {
+          "label": { "ja": "Wikidata", "en": "Wikidata" },
+          "url": { "ja": "https://www.wikidata.org/wiki/Q7207", "en": "https://www.wikidata.org/wiki/Q7207" }
+        }
+      ]
+    },
+    {
+      "from": "1536-05-17",
+      "title": { "ja": "レディ・エリザベス", "en": "Lady Elizabeth" },
+      "summary": { "ja": "両親の結婚が無効とされ、王位継承から外された。", "en": "Removed from the succession when her parents' marriage was annulled." }
+    },
+    {
+      "from": "1544",
+      "summary": {
+        "ja": "第三継承法で、メアリーに次ぐ王位継承順位に戻された。",
+        "en": "Restored to the succession after Mary by the Third Succession Act."
+      }
+    },
+    {
+      "from": "1554-03-18",
+      "summary": {
+        "ja": "ワイアットの乱への関与を疑われ、ロンドン塔に入れられた後、ウッドストックに軟禁された。",
+        "en": "Sent to the Tower over Wyatt's rebellion, then held under house arrest at Woodstock."
+      }
+    },
+    {
+      "from": "1558-11-17",
+      "title": { "ja": "イングランド女王", "en": "Queen of England" },
+      "rank": "sovereign",
+      "summary": { "ja": "姉の死で、25歳で即位した。", "en": "Came to the throne at 25 on her half-sister's death." }
+    }
+  ],
+  "relations": [
+    { "type": "child_of", "target": "henry_viii", "kind": "biological" },
+    { "type": "child_of", "target": "anne_boleyn", "kind": "biological" },
+    { "type": "child_of", "target": "catherine_parr", "kind": "step", "from": "1543-07-12" },
+    { "type": "succeeds", "target": "mary_i", "from": "1558-11-17" }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "valois",
+  "category": "house",
+  "appear_at": "1485",
+  "color": "#1d4ed8",
+  "states": [
+    {
+      "name": { "ja": "ヴァロワ家", "en": "House of Valois" },
+      "status": "active",
+      "summary": {
+        "ja": "フランスの王家。オルレアン家とアングレーム家の分家を含む。",
+        "en": "Royal house of France, including its Orléans and Angoulême branches."
+      },
+      "external_links": [
+        {
+          "label": { "ja": "Wikipedia", "en": "Wikipedia" },
+          "url": {
+            "ja": "https://ja.wikipedia.org/wiki/%E3%83%B4%E3%82%A1%E3%83%AD%E3%83%AF%E5%AE%B6",
+            "en": "https://en.wikipedia.org/wiki/House_of_Valois"
+          }
+        }
+      ]
+    }
+  ],
+  "belongs_to": [],
+  "members": [
+    { "id": "louis_xii", "to": "1515-01-01" },
+    { "id": "claude_france", "to": "1524-07" },
+    { "id": "francis_i", "to": "1547-03-31" },
+    { "id": "henry_ii" }
+  ],
+  "relations": []
+}

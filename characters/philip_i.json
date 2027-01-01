@@ -1,0 +1,48 @@
+{
+  "id": "philip_i",
+  "appear_at": "1485",
+  "birth": { "at": "1478" },
+  "states": [
+    {
+      "name": { "ja": "フィリップ（端麗公）", "en": "Philip the Handsome" },
+      "aliases": { "ja": ["フェリペ1世"], "en": ["Philip I of Castile"] },
+      "title": { "ja": "ブルゴーニュ公", "en": "Duke of Burgundy" },
+      "rank": "royal",
+      "status": "alive",
+      "summary": {
+        "ja": "マクシミリアン1世の長男。母マリーからネーデルラントを受け継いだ。",
+        "en": "Son of Maximilian I. Inherited the Low Countries from his mother Mary."
+      },
+      "external_links": [
+        {
+          "label": { "ja": "Wikipedia", "en": "Wikipedia" },
+          "url": {
+            "ja": "https://ja.wikipedia.org/wiki/%E3%83%95%E3%82%A7%E3%83%AA%E3%83%9A1%E4%B8%96_(%E3%82%AB%E3%82%B9%E3%83%86%E3%82%A3%E3%83%BC%E3%83%AA%E3%83%A3%E7%8E%8B)",
+            "en": "https://en.wikipedia.org/wiki/Philip_the_Handsome"
+          }
+        },
+        {
+          "label": { "ja": "Wikidata", "en": "Wikidata" },
+          "url": { "ja": "https://www.wikidata.org/wiki/Q157098", "en": "https://www.wikidata.org/wiki/Q157098" }
+        }
+      ]
+    },
+    {
+      "from": "1506-04-28",
+      "title": { "ja": "カスティーリャ王フェリペ1世", "en": "King Philip I of Castile" },
+      "rank": "sovereign",
+      "summary": {
+        "ja": "妻フアナとスペインに渡り、カスティーリャ王になった。",
+        "en": "Travelled to Spain with his wife Joanna and became King of Castile."
+      }
+    },
+    {
+      "from": "1506-09-25",
+      "status": "dead",
+      "summary": { "ja": "スペインに渡って5か月後に、28歳で死去。", "en": "Died aged 28, five months after reaching Spain." }
+    }
+  ],
+  "relations": [
+    { "type": "child_of", "target": "maximilian_i", "kind": "biological" }
+  ]
+}

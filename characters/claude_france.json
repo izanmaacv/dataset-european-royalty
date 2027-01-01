@@ -1,0 +1,45 @@
+{
+  "id": "claude_france",
+  "appear_at": "1499-10-13",
+  "birth": { "at": "1499-10-13" },
+  "states": [
+    {
+      "from": "1499-10-13",
+      "name": { "ja": "クロード・ド・フランス", "en": "Claude of France" },
+      "title": { "ja": "フランス王女", "en": "Princess of France" },
+      "rank": "royal",
+      "status": "alive",
+      "summary": { "ja": "ルイ12世とアンヌの長女。", "en": "Eldest daughter of Louis XII and Anne." },
+      "external_links": [
+        {
+          "label": { "ja": "Wikipedia", "en": "Wikipedia" },
+          "url": {
+            "ja": "https://ja.wikipedia.org/wiki/%E3%82%AF%E3%83%AD%E3%83%BC%E3%83%89%E3%83%BB%E3%83%89%E3%83%BB%E3%83%95%E3%83%A9%E3%83%B3%E3%82%B9",
+            "en": "https://en.wikipedia.org/wiki/Claude_of_France"
+          }
+        },
+        {
+          "label": { "ja": "Wikidata", "en": "Wikidata" },
+          "url": { "ja": "https://www.wikidata.org/wiki/Q229208", "en": "https://www.wikidata.org/wiki/Q229208" }
+        }
+      ]
+    },
+    {
+      "from": "1514-01-09",
+      "title": { "ja": "ブルターニュ女公", "en": "Duchess of Brittany" },
+      "summary": { "ja": "母からブルターニュを継ぎ、5月にフランソワと結婚した。", "en": "Inherited Brittany from her mother and married Francis in May." }
+    },
+    {
+      "from": "1515-01-01",
+      "title": { "ja": "フランス王妃、ブルターニュ女公", "en": "Queen of France, Duchess of Brittany" },
+      "rank": "consort",
+      "summary": { "ja": "夫フランソワ1世の即位で王妃になった。", "en": "Became queen on the accession of her husband Francis I." }
+    },
+    { "from": "1524-07", "status": "dead", "summary": {"ja": "24歳で死去。", "en": "Died aged 24."} }
+  ],
+  "relations": [
+    { "type": "child_of", "target": "louis_xii", "kind": "biological" },
+    { "type": "child_of", "target": "anne_brittany", "kind": "biological" },
+    { "type": "spouse", "target": "francis_i", "from": "1514-05-18" }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "id": "maximilian_i",
+  "appear_at": "1485",
+  "birth": { "at": "1459-03-22" },
+  "states": [
+    {
+      "name": { "ja": "マクシミリアン1世", "en": "Maximilian I" },
+      "title": { "ja": "オーストリア大公", "en": "Archduke of Austria" },
+      "rank": "royal",
+      "status": "alive",
+      "summary": {
+        "ja": "皇帝フリードリヒ3世の息子。亡き妻マリーから、子を通じてブルゴーニュ領を得た。",
+        "en": "Son of Emperor Frederick III. Holds the Burgundian lands through his late wife Mary's children."
+      },
+      "external_links": [
+        {
+          "label": { "ja": "Wikipedia", "en": "Wikipedia" },
+          "url": {
+            "ja": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%82%AF%E3%82%B7%E3%83%9F%E3%83%AA%E3%82%A2%E3%83%B31%E4%B8%96_(%E7%A5%9E%E8%81%96%E3%83%AD%E3%83%BC%E3%83%9E%E7%9A%87%E5%B8%9D)",
+            "en": "https://en.wikipedia.org/wiki/Maximilian_I,_Holy_Roman_Emperor"
+          }
+        },
+        {
+          "label": { "ja": "Wikidata", "en": "Wikidata" },
+          "url": { "ja": "https://www.wikidata.org/wiki/Q150726", "en": "https://www.wikidata.org/wiki/Q150726" }
+        }
+      ]
+    },
+    {
+      "from": "1486-02-16",
+      "title": { "ja": "ローマ王", "en": "King of the Romans" },
+      "rank": "sovereign",
+      "summary": { "ja": "父の後継として、ローマ王に選ばれた。", "en": "Elected King of the Romans as his father's successor." }
+    },
+    {
+      "from": "1508-02-04",
+      "title": { "ja": "神聖ローマ皇帝", "en": "Holy Roman Emperor" },
+      "rank": "emperor",
+      "summary": {
+        "ja": "皇帝を名乗る。子や孫の結婚で、ハプスブルク家の領土を広げた。",
+        "en": "Took the imperial title. Marriages of his children and grandchildren extended Habsburg lands."
+      }
+    },
+    { "from": "1519-01-12", "status": "dead", "summary": {"ja": "59歳で死去。", "en": "Died aged 59."} }
+  ],
+  "relations": [
+    {
+      "type": "engaged",
+      "target": "anne_brittany",
+      "label": { "ja": "代理結婚", "en": "Marriage by proxy" },
+      "from": "1490-12-19",
+      "to": "1491-12-05"
+    }
+  ]
+}

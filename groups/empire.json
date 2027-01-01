@@ -1,0 +1,54 @@
+{
+  "id": "empire",
+  "category": "nation",
+  "appear_at": "1485",
+  "color": "#7c3aed",
+  "states": [
+    {
+      "name": { "ja": "神聖ローマ帝国", "en": "Holy Roman Empire" },
+      "status": "active",
+      "summary": {
+        "ja": "ドイツの諸邦の連合。ここではオーストリアやネーデルラントなど、ハプスブルク家の領地を含む。",
+        "en": "A union of German states. Here it includes Habsburg lands such as Austria and the Low Countries."
+      },
+      "external_links": [
+        {
+          "label": { "ja": "Wikipedia", "en": "Wikipedia" },
+          "url": {
+            "ja": "https://ja.wikipedia.org/wiki/%E7%A5%9E%E8%81%96%E3%83%AD%E3%83%BC%E3%83%9E%E5%B8%9D%E5%9B%BD",
+            "en": "https://en.wikipedia.org/wiki/Holy_Roman_Empire"
+          }
+        }
+      ]
+    }
+  ],
+  "belongs_to": [],
+  "members": [
+    {
+      "id": "joanna_castile",
+      "role": { "ja": "ブルゴーニュ公妃", "en": "Duchess of Burgundy" },
+      "primary": true,
+      "from": "1496-10-20",
+      "to": "1506-04-27"
+    },
+    { "id": "maximilian_i", "role": {"ja": "大公・皇帝", "en": "Archduke, later Emperor"}, "to": "1519-01-12" },
+    { "id": "philip_i", "role": {"ja": "ブルゴーニュ公", "en": "Duke of Burgundy"}, "primary": true, "to": "1506-09-25" },
+    { "id": "margaret_austria", "role": {"ja": "大公女", "en": "Archduchess"}, "from": "1493-06", "to": "1497-04-02" },
+    { "id": "margaret_austria", "role": {"ja": "大公女", "en": "Archduchess"}, "from": "1499-10", "to": "1506" },
+    { "id": "margaret_austria", "role": {"ja": "ネーデルラント総督", "en": "Governor of the Netherlands"}, "from": "1507", "to": "1514" },
+    { "id": "margaret_austria", "role": {"ja": "大公女", "en": "Archduchess"}, "from": "1515", "to": "1518" },
+    {
+      "id": "margaret_austria",
+      "role": { "ja": "ネーデルラント総督", "en": "Governor of the Netherlands" },
+      "from": "1519",
+      "to": "1530-12-01"
+    },
+    { "id": "charles_v", "role": {"ja": "ブルゴーニュ公", "en": "Duke of Burgundy"}, "primary": true, "to": "1519-06-27" },
+    { "id": "charles_v", "role": {"ja": "皇帝", "en": "Emperor"}, "primary": true, "from": "1519-06-28", "to": "1556-08-26" },
+    { "id": "eleanor_austria", "role": {"ja": "大公女", "en": "Archduchess"}, "to": "1518-07-15" },
+    { "id": "eleanor_austria", "role": {"ja": "フランス王太后", "en": "Queen dowager of France"}, "from": "1548", "to": "1556-08" },
+    { "id": "ferdinand_i", "role": {"ja": "オーストリア大公", "en": "Archduke of Austria"}, "from": "1518-06", "to": "1556-08-26" },
+    { "id": "ferdinand_i", "role": {"ja": "皇帝", "en": "Emperor"}, "from": "1556-08-27" }
+  ],
+  "relations": []
+}

@@ -1,0 +1,51 @@
+{
+  "id": "catherine_medici",
+  "appear_at": "1519-04-13",
+  "birth": { "at": "1519-04-13" },
+  "states": [
+    {
+      "from": "1519-04-13",
+      "name": { "ja": "カトリーヌ・ド・メディシス", "en": "Catherine de' Medici" },
+      "title": { "ja": "メディチ家の娘", "en": "Daughter of the Medici family" },
+      "rank": "noble",
+      "status": "alive",
+      "summary": {
+        "ja": "フィレンツェの名門メディチ家の相続人。生後まもなく両親を亡くした。",
+        "en": "Heiress of the Medici of Florence, orphaned soon after birth."
+      },
+      "external_links": [
+        {
+          "label": { "ja": "Wikipedia", "en": "Wikipedia" },
+          "url": {
+            "ja": "https://ja.wikipedia.org/wiki/%E3%82%AB%E3%83%88%E3%83%AA%E3%83%BC%E3%83%8C%E3%83%BB%E3%83%89%E3%83%BB%E3%83%A1%E3%83%87%E3%82%A3%E3%82%B7%E3%82%B9",
+            "en": "https://en.wikipedia.org/wiki/Catherine_de'_Medici"
+          }
+        },
+        {
+          "label": { "ja": "Wikidata", "en": "Wikidata" },
+          "url": { "ja": "https://www.wikidata.org/wiki/Q131552", "en": "https://www.wikidata.org/wiki/Q131552" }
+        }
+      ]
+    },
+    {
+      "from": "1533-10-28",
+      "title": { "ja": "オルレアン公妃", "en": "Duchess of Orléans" },
+      "rank": "consort",
+      "summary": {
+        "ja": "親族の教皇クレメンス7世の計らいで、フランス王子アンリと結婚した。",
+        "en": "Married Prince Henry of France in a match arranged by her kinsman Pope Clement VII."
+      }
+    },
+    {
+      "from": "1536-08-10",
+      "title": { "ja": "フランス王太子妃", "en": "Dauphine of France" },
+      "summary": { "ja": "夫が王太子になった。", "en": "Her husband became Dauphin." }
+    },
+    {
+      "from": "1547-03-31",
+      "title": { "ja": "フランス王妃", "en": "Queen of France" },
+      "summary": { "ja": "夫アンリ2世の即位で王妃になった。", "en": "Became queen on the accession of her husband Henry II." }
+    }
+  ],
+  "relations": []
+}

@@ -1,0 +1,54 @@
+{
+  "id": "joanna_castile",
+  "appear_at": "1485",
+  "birth": { "at": "1479-11-06" },
+  "states": [
+    {
+      "name": { "ja": "フアナ", "en": "Joanna of Castile" },
+      "aliases": { "ja": ["フアナ・ラ・ロカ（狂女）"], "en": ["Joanna the Mad"] },
+      "title": { "ja": "スペイン王女", "en": "Infanta of Spain" },
+      "rank": "royal",
+      "status": "alive",
+      "summary": { "ja": "フェルナンド2世とイサベル1世の次女。", "en": "Second daughter of Ferdinand II and Isabella I." },
+      "external_links": [
+        {
+          "label": { "ja": "Wikipedia", "en": "Wikipedia" },
+          "url": {
+            "ja": "https://ja.wikipedia.org/wiki/%E3%83%95%E3%82%A2%E3%83%8A_(%E3%82%AB%E3%82%B9%E3%83%86%E3%82%A3%E3%83%BC%E3%83%AA%E3%83%A3%E5%A5%B3%E7%8E%8B)",
+            "en": "https://en.wikipedia.org/wiki/Joanna_of_Castile"
+          }
+        },
+        {
+          "label": { "ja": "Wikidata", "en": "Wikidata" },
+          "url": { "ja": "https://www.wikidata.org/wiki/Q171136", "en": "https://www.wikidata.org/wiki/Q171136" }
+        }
+      ]
+    },
+    {
+      "from": "1496-10-20",
+      "title": { "ja": "ブルゴーニュ公妃", "en": "Duchess of Burgundy" },
+      "rank": "consort",
+      "summary": { "ja": "ハプスブルク家のフィリップと結婚し、ネーデルラントに移った。", "en": "Married Philip of Habsburg and moved to the Low Countries." }
+    },
+    {
+      "from": "1504-11-26",
+      "title": { "ja": "カスティーリャ女王", "en": "Queen of Castile" },
+      "rank": "sovereign",
+      "summary": { "ja": "母の死でカスティーリャの女王になった。", "en": "Became Queen of Castile on her mother's death." }
+    },
+    {
+      "from": "1509-02",
+      "summary": {
+        "ja": "正気を失ったとされ、父によってトルデシリャスに幽閉された。称号は女王のまま。",
+        "en": "Declared insane and confined at Tordesillas by her father, though still queen in name."
+      }
+    },
+    { "from": "1555-04-12", "status": "dead", "summary": {"ja": "幽閉されたまま、75歳で死去。", "en": "Died in confinement aged 75."} }
+  ],
+  "relations": [
+    { "type": "child_of", "target": "ferdinand_ii", "kind": "biological" },
+    { "type": "child_of", "target": "isabella_i", "kind": "biological" },
+    { "type": "spouse", "target": "philip_i", "from": "1496-10-20" },
+    { "type": "succeeds", "target": "isabella_i", "from": "1504-11-26" }
+  ]
+}

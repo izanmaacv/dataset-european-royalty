@@ -1,0 +1,51 @@
+{
+  "id": "edward_vi",
+  "appear_at": "1537-10-12",
+  "birth": { "at": "1537-10-12" },
+  "states": [
+    {
+      "from": "1537-10-12",
+      "name": { "ja": "エドワード6世", "en": "Edward VI" },
+      "title": { "ja": "イングランド王太子", "en": "Heir to the English throne" },
+      "rank": "royal",
+      "status": "alive",
+      "summary": { "ja": "ヘンリー8世とジェーン・シーモアの息子。", "en": "Son of Henry VIII and Jane Seymour." },
+      "external_links": [
+        {
+          "label": { "ja": "Wikipedia", "en": "Wikipedia" },
+          "url": {
+            "ja": "https://ja.wikipedia.org/wiki/%E3%82%A8%E3%83%89%E3%83%AF%E3%83%BC%E3%83%896%E4%B8%96_(%E3%82%A4%E3%83%B3%E3%82%B0%E3%83%A9%E3%83%B3%E3%83%89%E7%8E%8B)",
+            "en": "https://en.wikipedia.org/wiki/Edward_VI"
+          }
+        },
+        {
+          "label": { "ja": "Wikidata", "en": "Wikidata" },
+          "url": { "ja": "https://www.wikidata.org/wiki/Q83229", "en": "https://www.wikidata.org/wiki/Q83229" }
+        }
+      ]
+    },
+    {
+      "from": "1547-01-28",
+      "title": { "ja": "イングランド王", "en": "King of England" },
+      "rank": "sovereign",
+      "summary": {
+        "ja": "9歳で即位した。政治は摂政たちが担い、プロテスタント化が進んだ。",
+        "en": "King at nine. Regents governed for him as England turned Protestant."
+      }
+    },
+    {
+      "from": "1553-07-06",
+      "status": "dead",
+      "summary": {
+        "ja": "15歳で死去。姉たちを外し、ジェーン・グレイを後継に指名していた。",
+        "en": "Died aged 15, having named Lady Jane Grey as heir over his half-sisters."
+      }
+    }
+  ],
+  "relations": [
+    { "type": "child_of", "target": "henry_viii", "kind": "biological" },
+    { "type": "child_of", "target": "jane_seymour", "kind": "biological" },
+    { "type": "child_of", "target": "catherine_parr", "kind": "step", "from": "1543-07-12" },
+    { "type": "succeeds", "target": "henry_viii", "from": "1547-01-28" }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "id": "england",
+  "category": "nation",
+  "appear_at": "1485",
+  "color": "#dc2626",
+  "states": [
+    {
+      "name": { "ja": "イングランド王国", "en": "Kingdom of England" },
+      "status": "active",
+      "summary": { "ja": "テューダー朝の王が治める王国。", "en": "Kingdom ruled by the Tudor monarchs." },
+      "external_links": [
+        {
+          "label": { "ja": "Wikipedia", "en": "Wikipedia" },
+          "url": {
+            "ja": "https://ja.wikipedia.org/wiki/%E3%82%A4%E3%83%B3%E3%82%B0%E3%83%A9%E3%83%B3%E3%83%89%E7%8E%8B%E5%9B%BD",
+            "en": "https://en.wikipedia.org/wiki/Kingdom_of_England"
+          }
+        }
+      ]
+    }
+  ],
+  "belongs_to": [],
+  "members": [
+    { "id": "henry_vii", "role": {"ja": "王", "en": "King"}, "from": "1485-08-22", "to": "1509-04-21" },
+    { "id": "elizabeth_york", "role": {"ja": "王妃", "en": "Queen"}, "to": "1503-02-11" },
+    { "id": "arthur_tudor", "role": {"ja": "王太子", "en": "Heir"}, "to": "1502-04-02" },
+    { "id": "margaret_tudor", "role": {"ja": "王女", "en": "Princess"}, "to": "1503-08-07" },
+    { "id": "henry_viii", "role": {"ja": "王子", "en": "Prince"}, "to": "1509-04-20" },
+    { "id": "henry_viii", "role": {"ja": "王", "en": "King"}, "from": "1509-04-21", "to": "1547-01-28" },
+    { "id": "mary_tudor_france", "role": {"ja": "王女", "en": "Princess"}, "to": "1514-10-08" },
+    { "id": "mary_tudor_france", "role": {"ja": "サフォーク公夫人", "en": "Duchess of Suffolk"}, "from": "1515-05", "to": "1533-06-25" },
+    { "id": "catherine_aragon", "role": {"ja": "王太子妃", "en": "Princess of Wales"}, "from": "1501-11-14", "to": "1509-06-10" },
+    { "id": "catherine_aragon", "role": {"ja": "王妃", "en": "Queen"}, "from": "1509-06-11", "to": "1533-05-22" },
+    { "id": "catherine_aragon", "role": {"ja": "前王太子妃", "en": "Dowager Princess"}, "from": "1533-05-23", "to": "1536-01-07" },
+    { "id": "anne_boleyn", "role": {"ja": "王妃の侍女", "en": "Maid of honour"}, "from": "1522", "to": "1533-01-24" },
+    { "id": "anne_boleyn", "role": {"ja": "王妃", "en": "Queen"}, "from": "1533-01-25", "to": "1536-05-19" },
+    { "id": "jane_seymour", "role": {"ja": "廷臣の娘", "en": "Courtier's daughter"}, "to": "1536-05-29" },
+    { "id": "jane_seymour", "role": {"ja": "王妃", "en": "Queen"}, "from": "1536-05-30", "to": "1537-10-24" },
+    { "id": "anne_cleves", "role": {"ja": "王妃", "en": "Queen"}, "from": "1540-01-06", "to": "1540-07-08" },
+    { "id": "anne_cleves", "role": {"ja": "王の愛する妹", "en": "The King's Beloved Sister"}, "from": "1540-07-09", "to": "1557-07-16" },
+    { "id": "catherine_howard", "role": {"ja": "貴族の娘", "en": "Nobleman's daughter"}, "to": "1540-07-27" },
+    { "id": "catherine_howard", "role": {"ja": "王妃", "en": "Queen"}, "from": "1540-07-28", "to": "1541-11-22" },
+    { "id": "catherine_parr", "role": {"ja": "貴族", "en": "Noblewoman"}, "to": "1543-07-11" },
+    { "id": "catherine_parr", "role": {"ja": "王妃", "en": "Queen"}, "from": "1543-07-12", "to": "1547-01-28" },
+    { "id": "catherine_parr", "role": {"ja": "王太后", "en": "Queen dowager"}, "from": "1547-01-29", "to": "1548-09-05" },
+    { "id": "mary_i", "role": {"ja": "王女", "en": "Princess"}, "to": "1553-07-18" },
+    { "id": "mary_i", "role": {"ja": "女王", "en": "Queen regnant"}, "from": "1553-07-19", "to": "1558-11-17" },
+    { "id": "elizabeth_i", "role": {"ja": "王女", "en": "Princess"}, "to": "1558-11-16" },
+    { "id": "elizabeth_i", "role": {"ja": "女王", "en": "Queen regnant"}, "from": "1558-11-17" },
+    { "id": "edward_vi", "role": {"ja": "王太子", "en": "Heir"}, "to": "1547-01-27" },
+    { "id": "edward_vi", "role": {"ja": "王", "en": "King"}, "from": "1547-01-28", "to": "1553-07-06" },
+    { "id": "philip_ii", "role": {"ja": "共同王", "en": "Co-ruler"}, "from": "1554-07-25", "to": "1558-11-17" }
+  ],
+  "relations": [
+    {
+      "type": "at_war",
+      "target": "france",
+      "label": { "ja": "神聖同盟の戦争", "en": "War of the Holy League" },
+      "from": "1512",
+      "to": "1514-08"
+    },
+    {
+      "type": "at_war",
+      "target": "france",
+      "label": { "ja": "イタリア戦争", "en": "Italian War of 1521–1526" },
+      "from": "1522-05-29",
+      "to": "1525-08-30"
+    },
+    {
+      "type": "at_war",
+      "target": "france",
+      "label": { "ja": "イタリア戦争", "en": "Italian War of 1542–1546" },
+      "from": "1543-06-22",
+      "to": "1546-06-07"
+    },
+    { "type": "at_war", "target": "france", "label": {"ja": "イタリア戦争", "en": "Italian War of 1551–1559"}, "from": "1557-06-07" },
+    {
+      "type": "ally",
+      "target": "spain",
+      "label": { "ja": "ウィンザー条約", "en": "Treaty of Windsor" },
+      "from": "1522-06-16",
+      "to": "1525-08-29"
+    },
+    {
+      "type": "ally",
+      "target": "spain",
+      "label": { "ja": "女王と王太子の結婚", "en": "Marriage alliance" },
+      "from": "1554-07-25",
+      "to": "1558-11-17"
+    }
+  ]
+}

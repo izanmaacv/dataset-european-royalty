@@ -1,0 +1,47 @@
+{
+  "id": "anne_brittany",
+  "appear_at": "1485",
+  "birth": { "at": "1477-01-25" },
+  "states": [
+    {
+      "name": { "ja": "アンヌ・ド・ブルターニュ", "en": "Anne of Brittany" },
+      "title": { "ja": "ブルターニュ公女", "en": "Princess of Brittany" },
+      "rank": "royal",
+      "status": "alive",
+      "summary": { "ja": "ブルターニュ公フランソワ2世の長女。", "en": "Eldest daughter of Francis II, Duke of Brittany." },
+      "external_links": [
+        {
+          "label": { "ja": "Wikipedia", "en": "Wikipedia" },
+          "url": {
+            "ja": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%B3%E3%83%8C%E3%83%BB%E3%83%89%E3%83%BB%E3%83%96%E3%83%AB%E3%82%BF%E3%83%BC%E3%83%8B%E3%83%A5",
+            "en": "https://en.wikipedia.org/wiki/Anne_of_Brittany"
+          }
+        },
+        {
+          "label": { "ja": "Wikidata", "en": "Wikidata" },
+          "url": { "ja": "https://www.wikidata.org/wiki/Q201143", "en": "https://www.wikidata.org/wiki/Q201143" }
+        }
+      ]
+    },
+    {
+      "from": "1488-09-09",
+      "title": { "ja": "ブルターニュ女公", "en": "Duchess of Brittany" },
+      "summary": { "ja": "父の死で、11歳でブルターニュを継いだ。", "en": "Inherited Brittany at eleven on her father's death." }
+    },
+    {
+      "from": "1491-12-06",
+      "title": { "ja": "フランス王妃、ブルターニュ女公", "en": "Queen of France, Duchess of Brittany" },
+      "rank": "consort",
+      "summary": {
+        "ja": "マクシミリアンとの代理結婚を破棄し、フランス王シャルル8世と結婚した。",
+        "en": "Gave up her proxy marriage to Maximilian and married Charles VIII of France."
+      }
+    },
+    {
+      "from": "1499-01-08",
+      "summary": { "ja": "シャルル8世の死後、次の王ルイ12世と再婚した。", "en": "After Charles VIII's death, married his successor Louis XII." }
+    },
+    { "from": "1514-01-09", "status": "dead", "summary": {"ja": "36歳で死去。", "en": "Died aged 36."} }
+  ],
+  "relations": []
+}

@@ -1,0 +1,52 @@
+{
+  "id": "anne_boleyn",
+  "appear_at": "1501~",
+  "birth": { "at": "1501~" },
+  "states": [
+    {
+      "from": "1501~",
+      "name": { "ja": "アン・ブーリン", "en": "Anne Boleyn" },
+      "title": { "ja": "ブーリン家の娘", "en": "Daughter of the Boleyn family" },
+      "rank": "noble",
+      "status": "alive",
+      "summary": {
+        "ja": "外交官トマス・ブーリンの娘。生年は1507年頃とする説もある。",
+        "en": "Daughter of the diplomat Thomas Boleyn. Some date her birth to about 1507."
+      },
+      "external_links": [
+        {
+          "label": { "ja": "Wikipedia", "en": "Wikipedia" },
+          "url": {
+            "ja": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%B3%E3%83%BB%E3%83%96%E3%83%BC%E3%83%AA%E3%83%B3",
+            "en": "https://en.wikipedia.org/wiki/Anne_Boleyn"
+          }
+        },
+        {
+          "label": { "ja": "Wikidata", "en": "Wikidata" },
+          "url": { "ja": "https://www.wikidata.org/wiki/Q80823", "en": "https://www.wikidata.org/wiki/Q80823" }
+        }
+      ]
+    },
+    { "from": "1515", "summary": {"ja": "フランス宮廷で、王妃クロードに仕える。", "en": "Served Queen Claude at the French court."} },
+    { "from": "1522", "summary": {"ja": "イングランドに戻り、王妃キャサリンに仕える。", "en": "Returned to England to serve Queen Catherine."} },
+    { "from": "1526", "summary": {"ja": "ヘンリー8世に求愛される。", "en": "Courted by Henry VIII."} },
+    {
+      "from": "1533-01-25",
+      "title": { "ja": "イングランド王妃", "en": "Queen of England" },
+      "rank": "consort",
+      "summary": { "ja": "ヘンリー8世の2人目の妃になった。", "en": "Became the second wife of Henry VIII." }
+    },
+    {
+      "from": "1536-05-19",
+      "status": "dead",
+      "summary": {
+        "ja": "姦通などの罪に問われ、結婚を無効とされたうえで処刑された。",
+        "en": "Executed on charges including adultery, after her marriage was annulled."
+      }
+    }
+  ],
+  "relations": [
+    { "type": "serves", "target": "claude_france", "from": "1515", "to": "1521" },
+    { "type": "serves", "target": "catherine_aragon", "from": "1522", "to": "1530" }
+  ]
+}

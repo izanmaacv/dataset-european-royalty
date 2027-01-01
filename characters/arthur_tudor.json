@@ -1,0 +1,54 @@
+{
+  "id": "arthur_tudor",
+  "appear_at": "1486-09-20",
+  "birth": { "at": "1486-09-20" },
+  "states": [
+    {
+      "from": "1486-09-20",
+      "name": { "ja": "アーサー・テューダー", "en": "Arthur Tudor" },
+      "title": { "ja": "コーンウォール公", "en": "Duke of Cornwall" },
+      "rank": "royal",
+      "status": "alive",
+      "summary": { "ja": "ヘンリー7世の長男で、王位継承者。", "en": "Eldest son and heir of Henry VII." },
+      "external_links": [
+        {
+          "label": { "ja": "Wikipedia", "en": "Wikipedia" },
+          "url": {
+            "ja": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%BC%E3%82%B5%E3%83%BC%E3%83%BB%E3%83%86%E3%83%A5%E3%83%BC%E3%83%80%E3%83%BC",
+            "en": "https://en.wikipedia.org/wiki/Arthur,_Prince_of_Wales"
+          }
+        },
+        {
+          "label": { "ja": "Wikidata", "en": "Wikidata" },
+          "url": { "ja": "https://www.wikidata.org/wiki/Q711801", "en": "https://www.wikidata.org/wiki/Q711801" }
+        }
+      ]
+    },
+    {
+      "from": "1489-11-29",
+      "title": { "ja": "プリンス・オブ・ウェールズ", "en": "Prince of Wales" },
+      "summary": {
+        "ja": "ヘンリー7世の長男で、王位継承者。スペインの王女キャサリンと婚約している。",
+        "en": "Heir of Henry VII, betrothed to the Spanish princess Catherine."
+      }
+    },
+    {
+      "from": "1501-11-14",
+      "summary": { "ja": "キャサリン・オブ・アラゴンと結婚し、ウェールズのラドロー城に移る。", "en": "Married Catherine of Aragon and moved to Ludlow Castle." }
+    },
+    {
+      "from": "1502-04-02",
+      "status": "dead",
+      "summary": {
+        "ja": "結婚から5か月足らずで、15歳で死去。弟のヘンリーが継承者になった。",
+        "en": "Died aged 15, less than five months after his wedding. His brother Henry became heir."
+      }
+    }
+  ],
+  "relations": [
+    { "type": "child_of", "target": "henry_vii", "kind": "biological" },
+    { "type": "child_of", "target": "elizabeth_york", "kind": "biological" },
+    { "type": "engaged", "target": "catherine_aragon", "from": "1489-03-26", "to": "1501-11-13" },
+    { "type": "spouse", "target": "catherine_aragon", "from": "1501-11-14" }
+  ]
+}

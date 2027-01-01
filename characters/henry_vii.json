@@ -1,0 +1,47 @@
+{
+  "id": "henry_vii",
+  "appear_at": "1485",
+  "birth": { "at": "1457-01-28" },
+  "states": [
+    {
+      "name": { "ja": "ヘンリー7世", "en": "Henry VII" },
+      "title": { "ja": "リッチモンド伯", "en": "Earl of Richmond" },
+      "rank": "noble",
+      "status": "alive",
+      "summary": {
+        "ja": "ランカスター派の王位請求者。亡命先から兵を率いて戻る。",
+        "en": "Lancastrian claimant to the English throne, returning from exile with an army."
+      },
+      "external_links": [
+        {
+          "label": { "ja": "Wikipedia", "en": "Wikipedia" },
+          "url": {
+            "ja": "https://ja.wikipedia.org/wiki/%E3%83%98%E3%83%B3%E3%83%AA%E3%83%BC7%E4%B8%96_(%E3%82%A4%E3%83%B3%E3%82%B0%E3%83%A9%E3%83%B3%E3%83%89%E7%8E%8B)",
+            "en": "https://en.wikipedia.org/wiki/Henry_VII_of_England"
+          }
+        },
+        {
+          "label": { "ja": "Wikidata", "en": "Wikidata" },
+          "url": { "ja": "https://www.wikidata.org/wiki/Q675493", "en": "https://www.wikidata.org/wiki/Q675493" }
+        }
+      ]
+    },
+    {
+      "from": "1485-08-22",
+      "title": { "ja": "イングランド王", "en": "King of England" },
+      "rank": "sovereign",
+      "summary": {
+        "ja": "ボズワースの戦いでリチャード3世を破って即位し、テューダー朝を開いた。",
+        "en": "Defeated Richard III at Bosworth and founded the Tudor dynasty."
+      }
+    },
+    {
+      "from": "1509-04-21",
+      "status": "dead",
+      "summary": { "ja": "52歳で死去。次男のヘンリーが後を継いだ。", "en": "Died aged 52. His second son Henry succeeded him." }
+    }
+  ],
+  "relations": [
+    { "type": "spouse", "target": "elizabeth_york", "from": "1486-01-18" }
+  ]
+}

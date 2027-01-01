@@ -1,0 +1,51 @@
+{
+  "id": "louis_xii",
+  "appear_at": "1485",
+  "birth": { "at": "1462-06-27" },
+  "states": [
+    {
+      "name": { "ja": "ルイ12世", "en": "Louis XII" },
+      "title": { "ja": "オルレアン公", "en": "Duke of Orléans" },
+      "rank": "royal",
+      "status": "alive",
+      "summary": { "ja": "フランス王家の分家、オルレアン家の当主。", "en": "Head of the Orléans branch of the French royal house." },
+      "external_links": [
+        {
+          "label": { "ja": "Wikipedia", "en": "Wikipedia" },
+          "url": {
+            "ja": "https://ja.wikipedia.org/wiki/%E3%83%AB%E3%82%A412%E4%B8%96_(%E3%83%95%E3%83%A9%E3%83%B3%E3%82%B9%E7%8E%8B)",
+            "en": "https://en.wikipedia.org/wiki/Louis_XII"
+          }
+        },
+        {
+          "label": { "ja": "Wikidata", "en": "Wikidata" },
+          "url": { "ja": "https://www.wikidata.org/wiki/Q58514", "en": "https://www.wikidata.org/wiki/Q58514" }
+        }
+      ]
+    },
+    {
+      "from": "1498-04-07",
+      "title": { "ja": "フランス王", "en": "King of France" },
+      "rank": "sovereign",
+      "summary": { "ja": "シャルル8世の死で即位した。", "en": "Succeeded on the death of Charles VIII." }
+    },
+    {
+      "from": "1499-01-08",
+      "summary": {
+        "ja": "最初の結婚を無効とし、前王の妃アンヌと結婚した。イタリアへの進出を続ける。",
+        "en": "Had his first marriage annulled to wed the late king's widow, Anne. Pursued wars in Italy."
+      }
+    },
+    {
+      "from": "1515-01-01",
+      "status": "dead",
+      "summary": {
+        "ja": "メアリー・テューダーとの結婚から3か月足らずで、52歳で死去。",
+        "en": "Died aged 52, less than three months after marrying Mary Tudor."
+      }
+    }
+  ],
+  "relations": [
+    { "type": "spouse", "target": "anne_brittany", "from": "1499-01-08" }
+  ]
+}

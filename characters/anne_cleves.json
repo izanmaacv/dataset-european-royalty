@@ -1,0 +1,52 @@
+{
+  "id": "anne_cleves",
+  "appear_at": "1515",
+  "birth": { "at": "1515" },
+  "states": [
+    {
+      "from": "1515",
+      "name": { "ja": "アン・オブ・クレーヴズ", "en": "Anne of Cleves" },
+      "title": { "ja": "クレーフェ公女", "en": "Princess of Cleves" },
+      "rank": "noble",
+      "status": "alive",
+      "summary": { "ja": "ドイツのクレーフェ公の娘。", "en": "Daughter of the German Duke of Cleves." },
+      "external_links": [
+        {
+          "label": { "ja": "Wikipedia", "en": "Wikipedia" },
+          "url": {
+            "ja": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%B3%E3%83%BB%E3%82%AA%E3%83%96%E3%83%BB%E3%82%AF%E3%83%AC%E3%83%BC%E3%83%B4%E3%82%BA",
+            "en": "https://en.wikipedia.org/wiki/Anne_of_Cleves"
+          }
+        },
+        {
+          "label": { "ja": "Wikidata", "en": "Wikidata" },
+          "url": { "ja": "https://www.wikidata.org/wiki/Q57126", "en": "https://www.wikidata.org/wiki/Q57126" }
+        }
+      ]
+    },
+    {
+      "from": "1540-01-06",
+      "title": { "ja": "イングランド王妃", "en": "Queen of England" },
+      "rank": "consort",
+      "summary": { "ja": "ヘンリー8世の4人目の妃になった。", "en": "Became the fourth wife of Henry VIII." }
+    },
+    {
+      "from": "1540-07-09",
+      "title": { "ja": "王の愛する妹", "en": "The King's Beloved Sister" },
+      "rank": "noble",
+      "summary": {
+        "ja": "半年で結婚を無効とされたが、同意して手厚い財産を受け、イングランドに残った。",
+        "en": "Accepted an annulment after six months, received a generous settlement and stayed in England."
+      }
+    },
+    {
+      "from": "1557-07-16",
+      "status": "dead",
+      "summary": {
+        "ja": "41〜42歳で死去。ヘンリー8世の6人の妃で、最後まで生きた。",
+        "en": "Died aged 41 or 42, the last survivor of Henry VIII's six wives."
+      }
+    }
+  ],
+  "relations": []
+}

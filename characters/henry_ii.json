@@ -1,0 +1,54 @@
+{
+  "id": "henry_ii",
+  "appear_at": "1519-03-31",
+  "birth": { "at": "1519-03-31" },
+  "states": [
+    {
+      "from": "1519-03-31",
+      "name": { "ja": "アンリ2世", "en": "Henry II" },
+      "title": { "ja": "フランス王子", "en": "Prince of France" },
+      "rank": "royal",
+      "status": "alive",
+      "summary": { "ja": "フランソワ1世とクロードの次男。", "en": "Second son of Francis I and Claude." },
+      "external_links": [
+        {
+          "label": { "ja": "Wikipedia", "en": "Wikipedia" },
+          "url": {
+            "ja": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%B3%E3%83%AA2%E4%B8%96_(%E3%83%95%E3%83%A9%E3%83%B3%E3%82%B9%E7%8E%8B)",
+            "en": "https://en.wikipedia.org/wiki/Henry_II_of_France"
+          }
+        },
+        {
+          "label": { "ja": "Wikidata", "en": "Wikidata" },
+          "url": { "ja": "https://www.wikidata.org/wiki/Q132545", "en": "https://www.wikidata.org/wiki/Q132545" }
+        }
+      ]
+    },
+    {
+      "from": "1526-03",
+      "summary": { "ja": "父の身代わりとして、兄とともにスペインの人質になった。", "en": "Held hostage in Spain with his brother in their father's place." }
+    },
+    {
+      "from": "1530-07",
+      "summary": { "ja": "4年余りの人質生活を終え、フランスに戻った。", "en": "Returned to France after more than four years as a hostage." }
+    },
+    {
+      "from": "1536-08-10",
+      "title": { "ja": "フランス王太子", "en": "Dauphin of France" },
+      "summary": { "ja": "兄の死で王位継承者になった。", "en": "Became heir on his elder brother's death." }
+    },
+    {
+      "from": "1547-03-31",
+      "title": { "ja": "フランス王", "en": "King of France" },
+      "rank": "sovereign",
+      "summary": { "ja": "父の死で即位した。", "en": "Succeeded his father." }
+    },
+    { "from": "1551-09", "summary": {"ja": "父の代からの争いを継ぎ、カール5世と戦う。", "en": "Took up his father's struggle against Charles V."} }
+  ],
+  "relations": [
+    { "type": "child_of", "target": "francis_i", "kind": "biological" },
+    { "type": "child_of", "target": "claude_france", "kind": "biological" },
+    { "type": "spouse", "target": "catherine_medici", "from": "1533-10-28" },
+    { "type": "succeeds", "target": "francis_i", "from": "1547-03-31" }
+  ]
+}

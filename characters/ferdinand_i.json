@@ -1,0 +1,59 @@
+{
+  "id": "ferdinand_i",
+  "appear_at": "1503-03-10",
+  "birth": { "at": "1503-03-10" },
+  "states": [
+    {
+      "from": "1503-03-10",
+      "name": { "ja": "フェルディナント1世", "en": "Ferdinand I" },
+      "title": { "ja": "スペイン王子", "en": "Infante of Spain" },
+      "rank": "royal",
+      "status": "alive",
+      "summary": { "ja": "フィリップとフアナの次男。スペインで生まれ育つ。", "en": "Second son of Philip and Joanna, born and raised in Spain." },
+      "external_links": [
+        {
+          "label": { "ja": "Wikipedia", "en": "Wikipedia" },
+          "url": {
+            "ja": "https://ja.wikipedia.org/wiki/%E3%83%95%E3%82%A7%E3%83%AB%E3%83%87%E3%82%A3%E3%83%8A%E3%83%B3%E3%83%881%E4%B8%96_(%E7%A5%9E%E8%81%96%E3%83%AD%E3%83%BC%E3%83%9E%E7%9A%87%E5%B8%9D)",
+            "en": "https://en.wikipedia.org/wiki/Ferdinand_I,_Holy_Roman_Emperor"
+          }
+        },
+        {
+          "label": { "ja": "Wikidata", "en": "Wikidata" },
+          "url": { "ja": "https://www.wikidata.org/wiki/Q150611", "en": "https://www.wikidata.org/wiki/Q150611" }
+        }
+      ]
+    },
+    {
+      "from": "1521",
+      "title": { "ja": "オーストリア大公", "en": "Archduke of Austria" },
+      "summary": { "ja": "兄カールからオーストリアを任された。", "en": "Entrusted with Austria by his brother Charles." }
+    },
+    {
+      "from": "1526-12-17",
+      "title": { "ja": "オーストリア大公、ボヘミア王、ハンガリー王", "en": "Archduke of Austria, King of Bohemia and Hungary" },
+      "rank": "sovereign",
+      "summary": {
+        "ja": "妻の弟ラヨシュ2世の戦死で、ボヘミアとハンガリーの王に選ばれた。",
+        "en": "Elected King of Bohemia and Hungary after his brother-in-law Louis II fell in battle."
+      }
+    },
+    {
+      "from": "1531-01-05",
+      "title": { "ja": "ローマ王、ボヘミア王、ハンガリー王", "en": "King of the Romans, Bohemia and Hungary" },
+      "summary": { "ja": "ローマ王に選ばれ、兄の後継者になった。", "en": "Elected King of the Romans as his brother's heir." }
+    },
+    {
+      "from": "1556-08-27",
+      "title": { "ja": "神聖ローマ皇帝", "en": "Holy Roman Emperor" },
+      "rank": "emperor",
+      "summary": { "ja": "兄の退位で帝国を継いだ。", "en": "Took over the Empire on his brother's abdication." }
+    }
+  ],
+  "relations": [
+    { "type": "child_of", "target": "philip_i", "kind": "biological" },
+    { "type": "child_of", "target": "joanna_castile", "kind": "biological" },
+    { "type": "serves", "target": "charles_v", "from": "1521", "to": "1556-08-26" },
+    { "type": "succeeds", "target": "charles_v", "from": "1556-08-27" }
+  ]
+}

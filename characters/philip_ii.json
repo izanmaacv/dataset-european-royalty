@@ -1,0 +1,49 @@
+{
+  "id": "philip_ii",
+  "appear_at": "1527-05-21",
+  "birth": { "at": "1527-05-21" },
+  "states": [
+    {
+      "from": "1527-05-21",
+      "name": { "ja": "フェリペ2世", "en": "Philip II" },
+      "title": { "ja": "スペイン王太子", "en": "Heir to the Spanish throne" },
+      "rank": "royal",
+      "status": "alive",
+      "summary": { "ja": "カール5世とイサベルの長男。", "en": "Eldest son of Charles V and Isabella." },
+      "external_links": [
+        {
+          "label": { "ja": "Wikipedia", "en": "Wikipedia" },
+          "url": {
+            "ja": "https://ja.wikipedia.org/wiki/%E3%83%95%E3%82%A7%E3%83%AA%E3%83%9A2%E4%B8%96_(%E3%82%B9%E3%83%9A%E3%82%A4%E3%83%B3%E7%8E%8B)",
+            "en": "https://en.wikipedia.org/wiki/Philip_II_of_Spain"
+          }
+        },
+        {
+          "label": { "ja": "Wikidata", "en": "Wikidata" },
+          "url": { "ja": "https://www.wikidata.org/wiki/Q34417", "en": "https://www.wikidata.org/wiki/Q34417" }
+        }
+      ]
+    },
+    {
+      "from": "1554-07-25",
+      "title": { "ja": "イングランド共同王、スペイン王太子", "en": "Co-ruler of England and heir to Spain" },
+      "rank": "sovereign",
+      "summary": { "ja": "イングランド女王メアリー1世と結婚した。", "en": "Married Mary I of England." }
+    },
+    {
+      "from": "1556-01-16",
+      "title": { "ja": "スペイン王、イングランド共同王", "en": "King of Spain and co-ruler of England" },
+      "summary": { "ja": "父の退位でスペインを継いだ。", "en": "Inherited Spain on his father's abdication." }
+    },
+    {
+      "from": "1558-11-17",
+      "title": { "ja": "スペイン王", "en": "King of Spain" },
+      "summary": { "ja": "メアリー1世の死で、イングランドの共同王ではなくなった。", "en": "Ceased to be co-ruler of England on Mary I's death." }
+    }
+  ],
+  "relations": [
+    { "type": "child_of", "target": "charles_v", "kind": "biological" },
+    { "type": "child_of", "target": "isabella_portugal", "kind": "biological" },
+    { "type": "succeeds", "target": "charles_v", "from": "1556-01-16" }
+  ]
+}

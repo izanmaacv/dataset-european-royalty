@@ -1,0 +1,80 @@
+{
+  "id": "charles_v",
+  "appear_at": "1500-02-24",
+  "birth": { "at": "1500-02-24" },
+  "states": [
+    {
+      "from": "1500-02-24",
+      "name": { "ja": "カール5世", "en": "Charles V" },
+      "aliases": { "ja": ["カルロス1世"], "en": ["Charles I of Spain"] },
+      "title": { "ja": "ハプスブルク家の公子", "en": "Prince of the House of Habsburg" },
+      "rank": "royal",
+      "status": "alive",
+      "summary": { "ja": "フィリップとフアナの長男。", "en": "Eldest son of Philip and Joanna." },
+      "external_links": [
+        {
+          "label": { "ja": "Wikipedia", "en": "Wikipedia" },
+          "url": {
+            "ja": "https://ja.wikipedia.org/wiki/%E3%82%AB%E3%83%BC%E3%83%AB5%E4%B8%96_(%E7%A5%9E%E8%81%96%E3%83%AD%E3%83%BC%E3%83%9E%E7%9A%87%E5%B8%9D)",
+            "en": "https://en.wikipedia.org/wiki/Charles_V,_Holy_Roman_Emperor"
+          }
+        },
+        {
+          "label": { "ja": "Wikidata", "en": "Wikidata" },
+          "url": { "ja": "https://www.wikidata.org/wiki/Q32500", "en": "https://www.wikidata.org/wiki/Q32500" }
+        }
+      ]
+    },
+    {
+      "from": "1506-09-25",
+      "title": { "ja": "ブルゴーニュ公", "en": "Duke of Burgundy" },
+      "summary": { "ja": "父の死で、6歳でネーデルラントを継いだ。", "en": "Inherited the Low Countries at six on his father's death." }
+    },
+    {
+      "from": "1516-01-23",
+      "title": { "ja": "スペイン王カルロス1世", "en": "King Charles I of Spain" },
+      "rank": "sovereign",
+      "summary": { "ja": "祖父フェルナンドの死で、母フアナと共同のスペイン王になった。", "en": "Became King of Spain jointly with his mother Joanna." }
+    },
+    {
+      "from": "1519-06-28",
+      "title": { "ja": "神聖ローマ皇帝、スペイン王", "en": "Holy Roman Emperor and King of Spain" },
+      "rank": "emperor",
+      "summary": {
+        "ja": "フランソワ1世と争って皇帝に選ばれ、スペインからドイツまでを治める。",
+        "en": "Elected emperor over Francis I, he rules from Spain to Germany."
+      }
+    },
+    {
+      "from": "1556-01-16",
+      "title": { "ja": "神聖ローマ皇帝", "en": "Holy Roman Emperor" },
+      "summary": { "ja": "退位を進め、スペインを息子のフェリペに譲った。", "en": "Began abdicating and gave Spain to his son Philip." }
+    },
+    {
+      "from": "1556-08-27",
+      "title": { "ja": "前神聖ローマ皇帝", "en": "Former Holy Roman Emperor" },
+      "rank": "royal",
+      "summary": { "ja": "帝国を弟のフェルディナントに譲り、スペインへ退いた。", "en": "Left the Empire to his brother Ferdinand and withdrew to Spain." }
+    },
+    {
+      "from": "1558-09-21",
+      "status": "dead",
+      "summary": { "ja": "スペインのユステ修道院で、58歳で死去。", "en": "Died aged 58 at the monastery of Yuste in Spain." }
+    }
+  ],
+  "relations": [
+    { "type": "child_of", "target": "philip_i", "kind": "biological" },
+    { "type": "child_of", "target": "joanna_castile", "kind": "biological" },
+    { "type": "spouse", "target": "isabella_portugal", "from": "1526-03-11" },
+    {
+      "type": "hostile",
+      "target": "francis_i",
+      "label": { "ja": "宿敵", "en": "Arch-rivals" },
+      "from": "1519-06-28",
+      "to": "1547-03-31"
+    },
+    { "type": "hostile", "target": "henry_ii", "from": "1551-09", "to": "1556-02-05" },
+    { "type": "succeeds", "target": "maximilian_i", "from": "1519-06-28" },
+    { "type": "succeeds", "target": "ferdinand_ii", "from": "1516-01-23" }
+  ]
+}

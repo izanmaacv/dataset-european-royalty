@@ -1,0 +1,34 @@
+{
+  "id": "tudor",
+  "category": "house",
+  "appear_at": "1485",
+  "color": "#b91c1c",
+  "states": [
+    {
+      "name": { "ja": "テューダー家", "en": "House of Tudor" },
+      "status": "active",
+      "summary": { "ja": "1485年にイングランドの王位についた家。", "en": "The house that took the English throne in 1485." },
+      "external_links": [
+        {
+          "label": { "ja": "Wikipedia", "en": "Wikipedia" },
+          "url": {
+            "ja": "https://ja.wikipedia.org/wiki/%E3%83%86%E3%83%A5%E3%83%BC%E3%83%80%E3%83%BC%E6%9C%9D",
+            "en": "https://en.wikipedia.org/wiki/House_of_Tudor"
+          }
+        }
+      ]
+    }
+  ],
+  "belongs_to": [],
+  "members": [
+    { "id": "henry_vii", "to": "1509-04-21" },
+    { "id": "arthur_tudor", "to": "1502-04-02" },
+    { "id": "margaret_tudor", "to": "1541-10-18" },
+    { "id": "henry_viii", "to": "1547-01-28" },
+    { "id": "mary_tudor_france", "to": "1533-06-25" },
+    { "id": "mary_i", "to": "1558-11-17" },
+    { "id": "elizabeth_i" },
+    { "id": "edward_vi", "to": "1553-07-06" }
+  ],
+  "relations": []
+}

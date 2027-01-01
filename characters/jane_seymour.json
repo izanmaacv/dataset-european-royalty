@@ -1,0 +1,56 @@
+{
+  "id": "jane_seymour",
+  "appear_at": "1508~",
+  "birth": { "at": "1508~" },
+  "states": [
+    {
+      "from": "1508~",
+      "name": { "ja": "ジェーン・シーモア", "en": "Jane Seymour" },
+      "title": { "ja": "シーモア家の娘", "en": "Daughter of the Seymour family" },
+      "rank": "noble",
+      "status": "alive",
+      "summary": { "ja": "騎士ジョン・シーモアの娘。", "en": "Daughter of the knight Sir John Seymour." },
+      "external_links": [
+        {
+          "label": { "ja": "Wikipedia", "en": "Wikipedia" },
+          "url": {
+            "ja": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%82%A7%E3%83%BC%E3%83%B3%E3%83%BB%E3%82%B7%E3%83%BC%E3%83%A2%E3%82%A2",
+            "en": "https://en.wikipedia.org/wiki/Jane_Seymour"
+          }
+        },
+        {
+          "label": { "ja": "Wikidata", "en": "Wikidata" },
+          "url": { "ja": "https://www.wikidata.org/wiki/Q182637", "en": "https://www.wikidata.org/wiki/Q182637" }
+        }
+      ]
+    },
+    {
+      "from": "1527~",
+      "title": { "ja": "王妃の侍女", "en": "Lady-in-waiting" },
+      "summary": { "ja": "王妃キャサリンに仕えたとされる。", "en": "Thought to have served Queen Catherine." }
+    },
+    {
+      "from": "1536-05-30",
+      "title": { "ja": "イングランド王妃", "en": "Queen of England" },
+      "rank": "consort",
+      "summary": {
+        "ja": "アン・ブーリンの処刑から11日後に、ヘンリー8世の3人目の妃になった。",
+        "en": "Became Henry VIII's third wife eleven days after Anne Boleyn's execution."
+      }
+    },
+    {
+      "from": "1537-10-24",
+      "status": "dead",
+      "summary": { "ja": "エドワードを産んだ12日後に死去。", "en": "Died twelve days after giving birth to Edward." }
+    }
+  ],
+  "relations": [
+    {
+      "type": "serves",
+      "target": "catherine_aragon",
+      "label": { "ja": "主君（推定）", "en": "Mistress (probable)" },
+      "from": "1527~",
+      "to": "1531"
+    }
+  ]
+}

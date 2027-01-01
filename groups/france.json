@@ -1,0 +1,115 @@
+{
+  "id": "france",
+  "category": "nation",
+  "appear_at": "1485",
+  "color": "#2563eb",
+  "states": [
+    {
+      "name": { "ja": "フランス王国", "en": "Kingdom of France" },
+      "status": "active",
+      "summary": { "ja": "ヴァロワ朝の王が治める王国。", "en": "Kingdom ruled by the Valois kings." },
+      "external_links": [
+        {
+          "label": { "ja": "Wikipedia", "en": "Wikipedia" },
+          "url": {
+            "ja": "https://ja.wikipedia.org/wiki/%E3%83%95%E3%83%A9%E3%83%B3%E3%82%B9%E7%8E%8B%E5%9B%BD",
+            "en": "https://en.wikipedia.org/wiki/Kingdom_of_France"
+          }
+        }
+      ]
+    }
+  ],
+  "belongs_to": [],
+  "members": [
+    { "id": "margaret_austria", "role": {"ja": "王の婚約者", "en": "Betrothed of the king"}, "to": "1491-12-05" },
+    { "id": "margaret_austria", "role": {"ja": "大公女", "en": "Archduchess"}, "from": "1491-12-06", "to": "1493-05" },
+    { "id": "mary_tudor_france", "role": {"ja": "王妃", "en": "Queen"}, "from": "1514-10-09", "to": "1515-04" },
+    { "id": "anne_boleyn", "role": {"ja": "王妃の侍女", "en": "Maid of honour"}, "from": "1515", "to": "1521" },
+    { "id": "eleanor_austria", "role": {"ja": "王妃", "en": "Queen"}, "from": "1530-07-04", "to": "1547" },
+    { "id": "louis_xii", "role": {"ja": "オルレアン公", "en": "Duke of Orléans"}, "to": "1498-04-06" },
+    { "id": "louis_xii", "role": {"ja": "王", "en": "King"}, "from": "1498-04-07", "to": "1515-01-01" },
+    { "id": "anne_brittany", "role": {"ja": "王妃", "en": "Queen"}, "from": "1491-12-06", "to": "1514-01-09" },
+    { "id": "claude_france", "role": {"ja": "王女", "en": "Princess"}, "to": "1514-12-31" },
+    { "id": "claude_france", "role": {"ja": "王妃", "en": "Queen"}, "from": "1515-01-01", "to": "1524-07" },
+    { "id": "francis_i", "role": {"ja": "王族", "en": "Prince of the blood"}, "to": "1514-12-31" },
+    { "id": "francis_i", "role": {"ja": "王", "en": "King"}, "from": "1515-01-01", "to": "1547-03-31" },
+    { "id": "henry_ii", "role": {"ja": "王子", "en": "Prince"}, "to": "1547-03-30" },
+    { "id": "henry_ii", "role": {"ja": "王", "en": "King"}, "from": "1547-03-31" },
+    { "id": "catherine_medici", "role": {"ja": "王子の妃", "en": "Prince's wife"}, "from": "1533-10-28", "to": "1547-03-30" },
+    { "id": "catherine_medici", "role": {"ja": "王妃", "en": "Queen"}, "from": "1547-03-31" }
+  ],
+  "relations": [
+    { "type": "at_war", "target": "spain", "label": {"ja": "ナポリをめぐる戦争", "en": "War over Naples"}, "from": "1502", "to": "1504" },
+    {
+      "type": "at_war",
+      "target": "spain",
+      "label": { "ja": "イタリア戦争", "en": "Italian War of 1521–1526" },
+      "from": "1521",
+      "to": "1526-01-14"
+    },
+    {
+      "type": "at_war",
+      "target": "spain",
+      "label": { "ja": "コニャック同盟戦争", "en": "War of the League of Cognac" },
+      "from": "1526-05-22",
+      "to": "1529-08-05"
+    },
+    {
+      "type": "at_war",
+      "target": "spain",
+      "label": { "ja": "イタリア戦争", "en": "Italian War of 1536–1538" },
+      "from": "1536",
+      "to": "1538-06-18"
+    },
+    {
+      "type": "at_war",
+      "target": "spain",
+      "label": { "ja": "イタリア戦争", "en": "Italian War of 1542–1546" },
+      "from": "1542-07-12",
+      "to": "1544-09-18"
+    },
+    {
+      "type": "at_war",
+      "target": "empire",
+      "label": { "ja": "イタリア戦争", "en": "Italian War of 1521–1526" },
+      "from": "1521",
+      "to": "1526-01-14"
+    },
+    {
+      "type": "at_war",
+      "target": "empire",
+      "label": { "ja": "コニャック同盟戦争", "en": "War of the League of Cognac" },
+      "from": "1526-05-22",
+      "to": "1529-08-05"
+    },
+    {
+      "type": "at_war",
+      "target": "empire",
+      "label": { "ja": "イタリア戦争", "en": "Italian War of 1536–1538" },
+      "from": "1536",
+      "to": "1538-06-18"
+    },
+    {
+      "type": "at_war",
+      "target": "empire",
+      "label": { "ja": "イタリア戦争", "en": "Italian War of 1542–1546" },
+      "from": "1542-07-12",
+      "to": "1544-09-18"
+    },
+    {
+      "type": "at_war",
+      "target": "empire",
+      "label": { "ja": "イタリア戦争", "en": "Italian War of 1551–1559" },
+      "from": "1551-09",
+      "to": "1556-02-05"
+    },
+    {
+      "type": "at_war",
+      "target": "spain",
+      "label": { "ja": "イタリア戦争", "en": "Italian War of 1551–1559" },
+      "from": "1551-09",
+      "to": "1556-02-05"
+    },
+    { "type": "at_war", "target": "spain", "label": {"ja": "イタリア戦争", "en": "Italian War of 1551–1559"}, "from": "1556-09" }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schema_version": "1.0",
+  "id": "european-royalty",
+  "title": { "ja": "ヨーロッパの王室 1485〜1558年", "en": "European Royalty, 1485–1558" },
+  "default_lang": "ja",
+  "supported_langs": ["ja", "en"],
+  "timeline_mode": "continuous",
+  "timeline": { "start": "1485", "end": "1558-12-31", "step": "year" },
+  "ranks": [
+    { "id": "noble", "order": 1, "label": {"ja": "貴族", "en": "Noble"} },
+    { "id": "royal", "order": 2, "label": {"ja": "王族", "en": "Royal"} },
+    { "id": "consort", "order": 3, "label": {"ja": "君主や王族の妃", "en": "Consort"} },
+    { "id": "sovereign", "order": 4, "label": {"ja": "君主", "en": "Sovereign"} },
+    { "id": "emperor", "order": 5, "label": {"ja": "皇帝", "en": "Emperor"} }
+  ],
+  "layout": { "network": {"axis": ["henry_viii", "charles_v", "francis_i"]}, "faction": {"group_by": "nation"} }
+}
