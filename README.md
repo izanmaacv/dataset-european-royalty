@@ -17,8 +17,8 @@ https://raw.githubusercontent.com/izanmaacv/dataset-european-royalty/HEAD/dist/d
 
 | 項目 | 値 |
 |---|---|
-| データ形式 | `1.0` |
-| 対応するツール | `1.0.0` 以降 |
+| データ形式 | `1.4` |
+| 対応するツール | `1.8.0` 以降 |
 | 確認 | `node tools/dataset.mjs version` |
 | 固定リンク | `?data=izanmaacv/dataset-european-royalty@<tag>` |
 
