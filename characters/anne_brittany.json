@@ -38,8 +38,19 @@
       }
     },
     {
+      "from": "1498-04-07",
+      "title": { "ja": "ブルターニュ女公、フランス王太后", "en": "Duchess of Brittany, Queen dowager of France" },
+      "rank": "royal",
+      "summary": {
+        "ja": "シャルル8世の死後、ブルターニュへ戻り、王太后となった。",
+        "en": "After Charles VIII's death, returned to Brittany as Queen dowager of France."
+      }
+    },
+    {
       "from": "1499-01-08",
-      "summary": { "ja": "シャルル8世の死後、次の王ルイ12世と再婚した。", "en": "After Charles VIII's death, married his successor Louis XII." }
+      "title": { "ja": "フランス王妃、ブルターニュ女公", "en": "Queen of France, Duchess of Brittany" },
+      "rank": "consort",
+      "summary": { "ja": "ルイ12世と再婚し、再びフランス王妃となった。", "en": "Remarried Louis XII and became Queen of France again." }
     },
     { "from": "1514-01-09", "status": "dead", "summary": {"ja": "36歳で死去。", "en": "Died aged 36."} }
   ],
