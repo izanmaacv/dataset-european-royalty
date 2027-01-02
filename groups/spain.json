@@ -36,7 +36,7 @@
     { "id": "charles_v", "role": {"ja": "前王", "en": "Former king"}, "from": "1556-08-27", "to": "1558-09-21" },
     { "id": "eleanor_austria", "role": {"ja": "フランス王太后", "en": "Queen dowager of France"}, "from": "1556-09", "to": "1558-02" },
     { "id": "ferdinand_i", "role": {"ja": "王子", "en": "Infante"}, "to": "1518-05" },
-    { "id": "isabella_portugal", "role": {"ja": "王妃", "en": "Queen"}, "from": "1526-03-11", "to": "1539-05-01" },
+    { "id": "isabella_portugal", "role": {"ja": "王妃", "en": "Queen"}, "from": "1526-03-10", "to": "1539-05-01", "primary": true },
     { "id": "philip_ii", "role": {"ja": "王太子", "en": "Heir"}, "primary": true, "to": "1556-01-15" },
     { "id": "philip_ii", "role": {"ja": "王", "en": "King"}, "primary": true, "from": "1556-01-16" }
   ],

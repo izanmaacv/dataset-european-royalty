@@ -1,0 +1,23 @@
+{
+  "id": "howard",
+  "category": "house",
+  "appear_at": "1485",
+  "color": "#a16207",
+  "states": [
+    {
+      "name": { "ja": "ハワード家", "en": "House of Howard" },
+      "status": "active",
+      "summary": {
+        "ja": "キャサリン・ハワードが生まれたイングランドの貴族家。",
+        "en": "The English noble family into which Catherine Howard was born."
+      },
+      "external_links": [
+        { "label": { "ja": "Wikipedia（ハワード家）", "en": "Wikipedia (House of Howard)" }, "url": { "ja": "https://en.wikipedia.org/wiki/House_of_Howard", "en": "https://en.wikipedia.org/wiki/House_of_Howard" } },
+        { "label": { "ja": "Wikipedia（キャサリン・ハワード）", "en": "Wikipedia (Catherine Howard)" }, "url": { "ja": "https://en.wikipedia.org/wiki/Catherine_Howard", "en": "https://en.wikipedia.org/wiki/Catherine_Howard" } }
+      ]
+    }
+  ],
+  "belongs_to": [],
+  "members": [{ "id": "catherine_howard", "from": "1524~", "to": "1542-02-13" }],
+  "relations": []
+}

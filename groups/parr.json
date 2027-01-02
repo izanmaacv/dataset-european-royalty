@@ -1,0 +1,22 @@
+{
+  "id": "parr",
+  "category": "house",
+  "appear_at": "1485",
+  "color": "#166534",
+  "states": [
+    {
+      "name": { "ja": "パー家", "en": "House of Parr" },
+      "status": "active",
+      "summary": {
+        "ja": "キャサリン・パーが生まれたイングランドの貴族家。",
+        "en": "The English noble family into which Catherine Parr was born."
+      },
+      "external_links": [
+        { "label": { "ja": "Wikipedia（キャサリン・パー）", "en": "Wikipedia (Catherine Parr)" }, "url": { "ja": "https://en.wikipedia.org/wiki/Catherine_Parr", "en": "https://en.wikipedia.org/wiki/Catherine_Parr" } }
+      ]
+    }
+  ],
+  "belongs_to": [],
+  "members": [{ "id": "catherine_parr", "from": "1512", "to": "1548-09-05" }],
+  "relations": []
+}

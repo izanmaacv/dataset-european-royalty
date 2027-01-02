@@ -1,0 +1,23 @@
+{
+  "id": "la_marck",
+  "category": "house",
+  "appear_at": "1485",
+  "color": "#7e22ce",
+  "states": [
+    {
+      "name": { "ja": "ラ・マルク家", "en": "House of La Marck" },
+      "status": "active",
+      "summary": {
+        "ja": "アン・オブ・クレーヴズの出生家。",
+        "en": "The birth house of Anne of Cleves."
+      },
+      "external_links": [
+        { "label": { "ja": "Wikipedia（ラ・マルク家）", "en": "Wikipedia (House of La Marck)" }, "url": { "ja": "https://en.wikipedia.org/wiki/House_of_La_Marck", "en": "https://en.wikipedia.org/wiki/House_of_La_Marck" } },
+        { "label": { "ja": "Wikipedia（アン・オブ・クレーヴズ）", "en": "Wikipedia (Anne of Cleves)" }, "url": { "ja": "https://en.wikipedia.org/wiki/Anne_of_Cleves", "en": "https://en.wikipedia.org/wiki/Anne_of_Cleves" } }
+      ]
+    }
+  ],
+  "belongs_to": [],
+  "members": [{ "id": "anne_cleves", "from": "1515", "to": "1557-07-16" }],
+  "relations": []
+}

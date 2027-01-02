@@ -1,0 +1,34 @@
+{
+  "id": "scotland",
+  "category": "nation",
+  "appear_at": "1485",
+  "color": "#2563eb",
+  "states": [
+    {
+      "name": { "ja": "スコットランド王国", "en": "Kingdom of Scotland" },
+      "status": "active",
+      "summary": {
+        "ja": "イングランドの北に位置する独立王国。",
+        "en": "An independent kingdom north of England."
+      },
+      "external_links": [
+        { "label": { "ja": "Wikipedia", "en": "Wikipedia" }, "url": { "ja": "https://en.wikipedia.org/wiki/Kingdom_of_Scotland", "en": "https://en.wikipedia.org/wiki/Kingdom_of_Scotland" } },
+        { "label": { "ja": "Wikipedia（マーガレット・テューダー）", "en": "Wikipedia (Margaret Tudor)" }, "url": { "ja": "https://en.wikipedia.org/wiki/Margaret_Tudor", "en": "https://en.wikipedia.org/wiki/Margaret_Tudor" } },
+        { "label": { "ja": "Wikipedia（古い同盟）", "en": "Wikipedia (Auld Alliance)" }, "url": { "ja": "https://en.wikipedia.org/wiki/Auld_Alliance", "en": "https://en.wikipedia.org/wiki/Auld_Alliance" } },
+        { "label": { "ja": "Wikipedia（フロドゥンの戦い）", "en": "Wikipedia (Battle of Flodden)" }, "url": { "ja": "https://en.wikipedia.org/wiki/Battle_of_Flodden", "en": "https://en.wikipedia.org/wiki/Battle_of_Flodden" } },
+        { "label": { "ja": "Wikipedia（1510年代のイングランド）", "en": "Wikipedia (1510s in England)" }, "url": { "ja": "https://en.wikipedia.org/wiki/1510s_in_England", "en": "https://en.wikipedia.org/wiki/1510s_in_England" } },
+        { "label": { "ja": "Wikipedia（ラフ・ウーイング）", "en": "Wikipedia (Rough Wooing)" }, "url": { "ja": "https://en.wikipedia.org/wiki/Rough_Wooing", "en": "https://en.wikipedia.org/wiki/Rough_Wooing" } },
+        { "label": { "ja": "Wikipedia（ブーローニュ条約）", "en": "Wikipedia (Treaty of Boulogne)" }, "url": { "ja": "https://en.wikipedia.org/wiki/Treaty_of_Boulogne_(1550)", "en": "https://en.wikipedia.org/wiki/Treaty_of_Boulogne_(1550)" } }
+      ]
+    }
+  ],
+  "belongs_to": [],
+  "members": [
+    { "id": "margaret_tudor", "from": "1503-08-08", "to": "1541-10-18" }
+  ],
+  "relations": [
+    { "type": "ally", "target": "france", "label": { "ja": "古い同盟", "en": "Auld Alliance" }, "from": "1485" },
+    { "type": "at_war", "target": "england", "label": { "ja": "フロドゥンの戦いとその後の戦役", "en": "Flodden campaign" }, "from": "1513-08-22", "to": "1514-08-07" },
+    { "type": "at_war", "target": "england", "label": { "ja": "ラフ・ウーイング", "en": "Rough Wooing" }, "from": "1543-12", "to": "1550-03-24" }
+  ]
+}

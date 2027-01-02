@@ -1,0 +1,43 @@
+{
+  "id": "brittany",
+  "category": "nation",
+  "appear_at": "1485",
+  "color": "#0f766e",
+  "states": [
+    {
+      "name": { "ja": "ブルターニュ公国", "en": "Duchy of Brittany" },
+      "status": "active",
+      "summary": {
+        "ja": "フランス王権と対立した独立公国。",
+        "en": "An independent duchy in conflict with the French crown."
+      },
+      "external_links": [
+        { "label": { "ja": "Wikipedia（ブルターニュ公国）", "en": "Wikipedia (Duchy of Brittany)" }, "url": { "ja": "https://en.wikipedia.org/wiki/Duchy_of_Brittany", "en": "https://en.wikipedia.org/wiki/Duchy_of_Brittany" } },
+        { "label": { "ja": "Wikipedia（アンヌ・ド・ブルターニュ）", "en": "Wikipedia (Anne of Brittany)" }, "url": { "ja": "https://en.wikipedia.org/wiki/Anne_of_Brittany", "en": "https://en.wikipedia.org/wiki/Anne_of_Brittany" } },
+        { "label": { "ja": "Wikipedia（クロード・ド・フランス）", "en": "Wikipedia (Claude of France)" }, "url": { "ja": "https://en.wikipedia.org/wiki/Claude_of_France", "en": "https://en.wikipedia.org/wiki/Claude_of_France" } },
+        { "label": { "ja": "Wikipedia（フランス・ブルターニュ戦争）", "en": "Wikipedia (French–Breton War)" }, "url": { "ja": "https://en.wikipedia.org/wiki/French%E2%80%93Breton_War", "en": "https://en.wikipedia.org/wiki/French%E2%80%93Breton_War" } },
+        { "label": { "ja": "Wikipedia（サブレ条約）", "en": "Wikipedia (Treaty of Sablé)" }, "url": { "ja": "https://en.wikipedia.org/wiki/Treaty_of_Sabl%C3%A9", "en": "https://en.wikipedia.org/wiki/Treaty_of_Sabl%C3%A9" } },
+        { "label": { "ja": "Wikipedia（レドン条約）", "en": "Wikipedia (Treaty of Redon)" }, "url": { "ja": "https://en.wikipedia.org/wiki/Treaty_of_Redon", "en": "https://en.wikipedia.org/wiki/Treaty_of_Redon" } },
+        { "label": { "ja": "Wikipedia（ブルターニュとフランスの合同）", "en": "Wikipedia (Union of Brittany and France)" }, "url": { "ja": "https://en.wikipedia.org/wiki/Union_of_the_Duchy_of_Brittany_with_the_Crown_of_France", "en": "https://en.wikipedia.org/wiki/Union_of_the_Duchy_of_Brittany_with_the_Crown_of_France" } }
+      ]
+    },
+    {
+      "from": "1532-08-13",
+      "name": { "ja": "ブルターニュ公国", "en": "Duchy of Brittany" },
+      "status": "dissolved",
+      "summary": {
+        "ja": "合同令によりフランス王領へ組み込まれた。",
+        "en": "The Edict of Union incorporated the duchy into the French crown."
+      }
+    }
+  ],
+  "belongs_to": [],
+  "members": [
+    { "id": "anne_brittany", "from": "1485", "to": "1514-01-09" },
+    { "id": "claude_france", "from": "1514-01-09", "to": "1524-07" }
+  ],
+  "relations": [
+    { "type": "at_war", "target": "france", "label": { "ja": "フランス・ブルターニュ戦争", "en": "French–Breton War" }, "from": "1487", "to": "1488-08-19" },
+    { "type": "at_war", "target": "france", "label": { "ja": "フランス・ブルターニュ戦争", "en": "French–Breton War" }, "from": "1489", "to": "1491-12-06" }
+  ]
+}

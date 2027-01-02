@@ -1,0 +1,23 @@
+{
+  "id": "medici",
+  "category": "house",
+  "appear_at": "1485",
+  "color": "#4f46e5",
+  "states": [
+    {
+      "name": { "ja": "メディチ家", "en": "House of Medici" },
+      "status": "active",
+      "summary": {
+        "ja": "カトリーヌ・ド・メディシスの出生家。",
+        "en": "The birth house of Catherine de' Medici."
+      },
+      "external_links": [
+        { "label": { "ja": "Wikipedia（メディチ家）", "en": "Wikipedia (House of Medici)" }, "url": { "ja": "https://en.wikipedia.org/wiki/House_of_Medici", "en": "https://en.wikipedia.org/wiki/House_of_Medici" } },
+        { "label": { "ja": "Wikipedia（カトリーヌ・ド・メディシス）", "en": "Wikipedia (Catherine de' Medici)" }, "url": { "ja": "https://en.wikipedia.org/wiki/Catherine_de%27_Medici", "en": "https://en.wikipedia.org/wiki/Catherine_de%27_Medici" } }
+      ]
+    }
+  ],
+  "belongs_to": [],
+  "members": [{ "id": "catherine_medici", "from": "1519-04-13" }],
+  "relations": []
+}

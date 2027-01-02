@@ -1,0 +1,22 @@
+{
+  "id": "seymour",
+  "category": "house",
+  "appear_at": "1485",
+  "color": "#0e7490",
+  "states": [
+    {
+      "name": { "ja": "シーモア家", "en": "House of Seymour" },
+      "status": "active",
+      "summary": {
+        "ja": "ジェーン・シーモアが生まれたイングランドの貴族家。",
+        "en": "The English noble family into which Jane Seymour was born."
+      },
+      "external_links": [
+        { "label": { "ja": "Wikipedia（ジェーン・シーモア）", "en": "Wikipedia (Jane Seymour)" }, "url": { "ja": "https://en.wikipedia.org/wiki/Jane_Seymour", "en": "https://en.wikipedia.org/wiki/Jane_Seymour" } }
+      ]
+    }
+  ],
+  "belongs_to": [],
+  "members": [{ "id": "jane_seymour", "from": "1508~", "to": "1537-10-24" }],
+  "relations": []
+}
