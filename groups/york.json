@@ -1,0 +1,23 @@
+{
+  "id": "york",
+  "category": "house",
+  "appear_at": "1485",
+  "color": "#7c3aed",
+  "states": [
+    {
+      "name": { "ja": "ヨーク家", "en": "House of York" },
+      "status": "active",
+      "summary": {
+        "ja": "イングランド王家の一つ。エリザベス・オブ・ヨークの出生家。",
+        "en": "An English royal house and Elizabeth of York's birth house."
+      },
+      "external_links": [
+        { "label": { "ja": "Wikipedia（ヨーク家）", "en": "Wikipedia (House of York)" }, "url": { "ja": "https://en.wikipedia.org/wiki/House_of_York", "en": "https://en.wikipedia.org/wiki/House_of_York" } },
+        { "label": { "ja": "Wikipedia（エリザベス・オブ・ヨーク）", "en": "Wikipedia (Elizabeth of York)" }, "url": { "ja": "https://en.wikipedia.org/wiki/Elizabeth_of_York", "en": "https://en.wikipedia.org/wiki/Elizabeth_of_York" } }
+      ]
+    }
+  ],
+  "belongs_to": [],
+  "members": [{ "id": "elizabeth_york", "from": "1485", "to": "1503-02-11" }],
+  "relations": []
+}

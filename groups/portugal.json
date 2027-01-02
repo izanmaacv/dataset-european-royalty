@@ -1,0 +1,27 @@
+{
+  "id": "portugal",
+  "category": "nation",
+  "appear_at": "1485",
+  "color": "#16a34a",
+  "states": [
+    {
+      "name": { "ja": "ポルトガル王国", "en": "Kingdom of Portugal" },
+      "status": "active",
+      "summary": {
+        "ja": "アヴィス朝の王が治める王国。",
+        "en": "Kingdom ruled by the House of Aviz."
+      },
+      "external_links": [
+        { "label": { "ja": "Wikipedia（ポルトガル王国）", "en": "Wikipedia (Kingdom of Portugal)" }, "url": { "ja": "https://en.wikipedia.org/wiki/Kingdom_of_Portugal", "en": "https://en.wikipedia.org/wiki/Kingdom_of_Portugal" } },
+        { "label": { "ja": "Wikipedia（イサベル・デ・ポルトガル）", "en": "Wikipedia (Isabella of Portugal)" }, "url": { "ja": "https://en.wikipedia.org/wiki/Isabella_of_Portugal", "en": "https://en.wikipedia.org/wiki/Isabella_of_Portugal" } },
+        { "label": { "ja": "Wikipedia（エレオノール・ドートリッシュ）", "en": "Wikipedia (Eleanor of Austria)" }, "url": { "ja": "https://en.wikipedia.org/wiki/Eleanor_of_Austria", "en": "https://en.wikipedia.org/wiki/Eleanor_of_Austria" } }
+      ]
+    }
+  ],
+  "belongs_to": [],
+  "members": [
+    { "id": "isabella_portugal", "from": "1503-10-24", "to": "1526-03-10" },
+    { "id": "eleanor_austria", "role": { "ja": "王妃", "en": "Queen" }, "from": "1518-07-16", "to": "1521-12-13" }
+  ],
+  "relations": []
+}

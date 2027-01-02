@@ -1,0 +1,23 @@
+{
+  "id": "aviz",
+  "category": "house",
+  "appear_at": "1485",
+  "color": "#15803d",
+  "states": [
+    {
+      "name": { "ja": "アヴィス家", "en": "House of Aviz" },
+      "status": "active",
+      "summary": {
+        "ja": "ポルトガルを統治した王家。",
+        "en": "The royal house that ruled Portugal."
+      },
+      "external_links": [
+        { "label": { "ja": "Wikipedia（アヴィス家）", "en": "Wikipedia (House of Aviz)" }, "url": { "ja": "https://en.wikipedia.org/wiki/House_of_Aviz", "en": "https://en.wikipedia.org/wiki/House_of_Aviz" } },
+        { "label": { "ja": "Wikipedia（イサベル・デ・ポルトガル）", "en": "Wikipedia (Isabella of Portugal)" }, "url": { "ja": "https://en.wikipedia.org/wiki/Isabella_of_Portugal", "en": "https://en.wikipedia.org/wiki/Isabella_of_Portugal" } }
+      ]
+    }
+  ],
+  "belongs_to": [],
+  "members": [{ "id": "isabella_portugal", "from": "1503-10-24", "to": "1539-05-01" }],
+  "relations": []
+}

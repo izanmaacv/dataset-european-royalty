@@ -1,0 +1,23 @@
+{
+  "id": "montfort",
+  "category": "house",
+  "appear_at": "1485",
+  "color": "#9a3412",
+  "states": [
+    {
+      "name": { "ja": "モンフォール＝ブルターニュ家", "en": "House of Montfort-Brittany" },
+      "status": "active",
+      "summary": {
+        "ja": "ブルターニュ公国を治めた家系。アンヌ・ド・ブルターニュの出生家。",
+        "en": "The ruling house of Brittany and Anne of Brittany's birth house."
+      },
+      "external_links": [
+        { "label": { "ja": "Wikipedia（モンフォール＝ブルターニュ家）", "en": "Wikipedia (House of Montfort-Brittany)" }, "url": { "ja": "https://en.wikipedia.org/wiki/House_of_Montfort-Brittany", "en": "https://en.wikipedia.org/wiki/House_of_Montfort-Brittany" } },
+        { "label": { "ja": "Wikipedia（アンヌ・ド・ブルターニュ）", "en": "Wikipedia (Anne of Brittany)" }, "url": { "ja": "https://en.wikipedia.org/wiki/Anne_of_Brittany", "en": "https://en.wikipedia.org/wiki/Anne_of_Brittany" } }
+      ]
+    }
+  ],
+  "belongs_to": [],
+  "members": [{ "id": "anne_brittany", "from": "1485", "to": "1514-01-09" }],
+  "relations": []
+}

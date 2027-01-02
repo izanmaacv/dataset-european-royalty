@@ -1,0 +1,22 @@
+{
+  "id": "boleyn",
+  "category": "house",
+  "appear_at": "1485",
+  "color": "#be123c",
+  "states": [
+    {
+      "name": { "ja": "ブーリン家", "en": "Boleyn family" },
+      "status": "active",
+      "summary": {
+        "ja": "アン・ブーリンが生まれたイングランドの貴族家。",
+        "en": "The English noble family into which Anne Boleyn was born."
+      },
+      "external_links": [
+        { "label": { "ja": "Wikipedia（アン・ブーリン）", "en": "Wikipedia (Anne Boleyn)" }, "url": { "ja": "https://en.wikipedia.org/wiki/Anne_Boleyn", "en": "https://en.wikipedia.org/wiki/Anne_Boleyn" } }
+      ]
+    }
+  ],
+  "belongs_to": [],
+  "members": [{ "id": "anne_boleyn", "from": "1501~", "to": "1536-05-19" }],
+  "relations": []
+}

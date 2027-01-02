@@ -15,6 +15,62 @@
             "ja": "https://ja.wikipedia.org/wiki/%E3%82%A4%E3%83%B3%E3%82%B0%E3%83%A9%E3%83%B3%E3%83%89%E7%8E%8B%E5%9B%BD",
             "en": "https://en.wikipedia.org/wiki/Kingdom_of_England"
           }
+        },
+        {
+          "label": { "ja": "Wikipedia（1510年代）", "en": "Wikipedia (1510s)" },
+          "url": {
+            "ja": "https://en.wikipedia.org/wiki/1510s_in_England",
+            "en": "https://en.wikipedia.org/wiki/1510s_in_England"
+          }
+        },
+        {
+          "label": { "ja": "Wikipedia（1527年のウェストミンスター条約）", "en": "Wikipedia (Treaty of Westminster (1527))" },
+          "url": {
+            "ja": "https://en.wikipedia.org/wiki/Treaty_of_Westminster_(1527)",
+            "en": "https://en.wikipedia.org/wiki/Treaty_of_Westminster_(1527)"
+          }
+        },
+        {
+          "label": { "ja": "Wikipedia（1521〜1526年のイタリア戦争）", "en": "Wikipedia (Italian War of 1521–1526)" },
+          "url": {
+            "ja": "https://en.wikipedia.org/wiki/Italian_War_of_1521%E2%80%931526",
+            "en": "https://en.wikipedia.org/wiki/Italian_War_of_1521%E2%80%931526"
+          }
+        },
+        {
+          "label": { "ja": "Wikipedia（モア条約）", "en": "Wikipedia (Treaty of the More)" },
+          "url": {
+            "ja": "https://en.wikipedia.org/wiki/Treaty_of_the_More",
+            "en": "https://en.wikipedia.org/wiki/Treaty_of_the_More"
+          }
+        },
+        {
+          "label": { "ja": "Wikipedia（1543年）", "en": "Wikipedia (1543)" },
+          "url": {
+            "ja": "https://en.wikipedia.org/wiki/1543",
+            "en": "https://en.wikipedia.org/wiki/1543"
+          }
+        },
+        {
+          "label": { "ja": "Wikipedia（カンブレーの和約）", "en": "Wikipedia (Peace of Cambrai)" },
+          "url": {
+            "ja": "https://en.wikipedia.org/wiki/Peace_of_Cambrai",
+            "en": "https://en.wikipedia.org/wiki/Peace_of_Cambrai"
+          }
+        },
+        {
+          "label": { "ja": "Wikipedia（クレピーの和約）", "en": "Wikipedia (Treaty of Crépy)" },
+          "url": {
+            "ja": "https://en.wikipedia.org/wiki/Treaty_of_Cr%C3%A9py",
+            "en": "https://en.wikipedia.org/wiki/Treaty_of_Cr%C3%A9py"
+          }
+        },
+        {
+          "label": { "ja": "Wikipedia（レドン条約）", "en": "Wikipedia (Treaty of Redon)" },
+          "url": {
+            "ja": "https://en.wikipedia.org/wiki/Treaty_of_Redon",
+            "en": "https://en.wikipedia.org/wiki/Treaty_of_Redon"
+          }
         }
       ]
     }
@@ -40,6 +96,7 @@
     { "id": "anne_cleves", "role": {"ja": "王の愛する妹", "en": "The King's Beloved Sister"}, "from": "1540-07-09", "to": "1557-07-16" },
     { "id": "catherine_howard", "role": {"ja": "貴族の娘", "en": "Nobleman's daughter"}, "to": "1540-07-27" },
     { "id": "catherine_howard", "role": {"ja": "王妃", "en": "Queen"}, "from": "1540-07-28", "to": "1541-11-22" },
+    { "id": "catherine_howard", "role": {"ja": "囚人", "en": "Prisoner"}, "from": "1541-11-23", "to": "1542-02-13" },
     { "id": "catherine_parr", "role": {"ja": "貴族", "en": "Noblewoman"}, "to": "1543-07-11" },
     { "id": "catherine_parr", "role": {"ja": "王妃", "en": "Queen"}, "from": "1543-07-12", "to": "1547-01-28" },
     { "id": "catherine_parr", "role": {"ja": "王太后", "en": "Queen dowager"}, "from": "1547-01-29", "to": "1548-09-05" },
@@ -76,10 +133,45 @@
     { "type": "at_war", "target": "france", "label": {"ja": "イタリア戦争", "en": "Italian War of 1551–1559"}, "from": "1557-06-07" },
     {
       "type": "ally",
+      "target": "brittany",
+      "label": { "ja": "レドン条約", "en": "Treaty of Redon" },
+      "from": "1489-02-10",
+      "to": "1491-12-06"
+    },
+    {
+      "type": "ally",
       "target": "spain",
+      "label": { "ja": "ウェストミンスター条約", "en": "Treaty of Westminster" },
+      "from": "1511-11-17",
+      "to": "1514-08-07"
+    },
+    {
+      "type": "ally",
+      "target": "empire",
       "label": { "ja": "ウィンザー条約", "en": "Treaty of Windsor" },
       "from": "1522-06-16",
       "to": "1525-08-29"
+    },
+    {
+      "type": "ally",
+      "target": "france",
+      "label": { "ja": "ウェストミンスター条約", "en": "Treaty of Westminster" },
+      "from": "1527-04-30",
+      "to": "1529-08-05"
+    },
+    {
+      "type": "ally",
+      "target": "spain",
+      "label": { "ja": "対仏同盟", "en": "Alliance against France" },
+      "from": "1543-02-11",
+      "to": "1544-09-18"
+    },
+    {
+      "type": "ally",
+      "target": "empire",
+      "label": { "ja": "対仏同盟", "en": "Alliance against France" },
+      "from": "1543-02-11",
+      "to": "1544-09-18"
     },
     {
       "type": "ally",

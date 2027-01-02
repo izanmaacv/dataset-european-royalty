@@ -1,0 +1,25 @@
+{
+  "id": "cleves",
+  "category": "nation",
+  "appear_at": "1485",
+  "color": "#9333ea",
+  "states": [
+    {
+      "name": { "ja": "クレーフェ公国", "en": "Duchy of Cleves" },
+      "status": "active",
+      "summary": {
+        "ja": "ユーリヒ＝クレーフェ＝ベルクの統合公国の一部。",
+        "en": "Part of the United Duchies of Jülich-Cleves-Berg."
+      },
+      "external_links": [
+        { "label": { "ja": "Wikipedia（クレーフェ公国）", "en": "Wikipedia (Duchy of Cleves)" }, "url": { "ja": "https://en.wikipedia.org/wiki/Duchy_of_Cleves", "en": "https://en.wikipedia.org/wiki/Duchy_of_Cleves" } },
+        { "label": { "ja": "Wikipedia（アン・オブ・クレーヴズ）", "en": "Wikipedia (Anne of Cleves)" }, "url": { "ja": "https://en.wikipedia.org/wiki/Anne_of_Cleves", "en": "https://en.wikipedia.org/wiki/Anne_of_Cleves" } }
+      ]
+    }
+  ],
+  "belongs_to": [],
+  "members": [
+    { "id": "anne_cleves", "from": "1515", "to": "1540-01-05" }
+  ],
+  "relations": []
+}
