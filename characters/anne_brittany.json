@@ -53,10 +53,7 @@
       "summary": { "ja": "ルイ12世と再婚し、再びフランス王妃となった。", "en": "Remarried Louis XII and became Queen of France again." }
     },
     { "from": "1514-01-09", "status": "dead", "summary": {"ja": "36歳で死去。", "en": "Died aged 36."} },
-    {
-      "from": "1525",
-      "importance": "minor"
-    }
+    { "from": "1525", "importance": "minor" }
   ],
   "relations": []
 }
