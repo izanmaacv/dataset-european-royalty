@@ -16,6 +16,9 @@
         { "label": { "ja": "Wikipedia（マーガレット・テューダー）", "en": "Wikipedia (Margaret Tudor)" }, "url": { "ja": "https://en.wikipedia.org/wiki/Margaret_Tudor", "en": "https://en.wikipedia.org/wiki/Margaret_Tudor" } },
         { "label": { "ja": "Wikipedia（古い同盟）", "en": "Wikipedia (Auld Alliance)" }, "url": { "ja": "https://en.wikipedia.org/wiki/Auld_Alliance", "en": "https://en.wikipedia.org/wiki/Auld_Alliance" } },
         { "label": { "ja": "Wikipedia（フロドゥンの戦い）", "en": "Wikipedia (Battle of Flodden)" }, "url": { "ja": "https://en.wikipedia.org/wiki/Battle_of_Flodden", "en": "https://en.wikipedia.org/wiki/Battle_of_Flodden" } },
+        { "label": { "ja": "Wikipedia（ハッドン・リグの戦い）", "en": "Wikipedia (Battle of Haddon Rig)" }, "url": { "ja": "https://en.wikipedia.org/wiki/Battle_of_Haddon_Rig", "en": "https://en.wikipedia.org/wiki/Battle_of_Haddon_Rig" } },
+        { "label": { "ja": "Wikipedia（ソルウェイ・モスの戦い）", "en": "Wikipedia (Battle of Solway Moss)" }, "url": { "ja": "https://en.wikipedia.org/wiki/Battle_of_Solway_Moss", "en": "https://en.wikipedia.org/wiki/Battle_of_Solway_Moss" } },
+        { "label": { "ja": "Wikipedia（グリニッジ条約）", "en": "Wikipedia (Treaty of Greenwich)" }, "url": { "ja": "https://en.wikipedia.org/wiki/Treaty_of_Greenwich", "en": "https://en.wikipedia.org/wiki/Treaty_of_Greenwich" } },
         { "label": { "ja": "Wikipedia（1510年代のイングランド）", "en": "Wikipedia (1510s in England)" }, "url": { "ja": "https://en.wikipedia.org/wiki/1510s_in_England", "en": "https://en.wikipedia.org/wiki/1510s_in_England" } },
         { "label": { "ja": "Wikipedia（ラフ・ウーイング）", "en": "Wikipedia (Rough Wooing)" }, "url": { "ja": "https://en.wikipedia.org/wiki/Rough_Wooing", "en": "https://en.wikipedia.org/wiki/Rough_Wooing" } },
         { "label": { "ja": "Wikipedia（ブーローニュ条約）", "en": "Wikipedia (Treaty of Boulogne)" }, "url": { "ja": "https://en.wikipedia.org/wiki/Treaty_of_Boulogne_(1550)", "en": "https://en.wikipedia.org/wiki/Treaty_of_Boulogne_(1550)" } }
@@ -29,6 +32,7 @@
   "relations": [
     { "type": "ally", "target": "france", "label": { "ja": "古い同盟", "en": "Auld Alliance" }, "from": "1485" },
     { "type": "at_war", "target": "england", "label": { "ja": "フロドゥンの戦いとその後の戦役", "en": "Flodden campaign" }, "from": "1513-08-22", "to": "1514-08-07" },
+    { "type": "at_war", "target": "england", "label": { "ja": "1542年の英スコットランド戦争", "en": "Anglo-Scottish War of 1542" }, "from": "1542-08-24", "to": "1543-07-01" },
     { "type": "at_war", "target": "england", "label": { "ja": "ラフ・ウーイング", "en": "Rough Wooing" }, "from": "1543-12", "to": "1550-03-24" }
   ]
 }
