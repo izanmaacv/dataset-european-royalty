@@ -27,7 +27,8 @@
   ],
   "belongs_to": [],
   "members": [
-    { "id": "margaret_tudor", "from": "1503-08-08", "to": "1541-10-18" }
+    { "id": "margaret_tudor", "from": "1503-08-08", "to": "1515-09", "primary": true },
+    { "id": "margaret_tudor", "from": "1517-06-15", "to": "1541-10-18" }
   ],
   "relations": [
     { "type": "ally", "target": "france", "label": { "ja": "古い同盟", "en": "Auld Alliance" }, "from": "1485" },
