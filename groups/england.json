@@ -24,6 +24,13 @@
           }
         },
         {
+          "label": { "ja": "Wikipedia（マーガレット・テューダー）", "en": "Wikipedia (Margaret Tudor)" },
+          "url": {
+            "ja": "https://en.wikipedia.org/wiki/Margaret_Tudor",
+            "en": "https://en.wikipedia.org/wiki/Margaret_Tudor"
+          }
+        },
+        {
           "label": { "ja": "Wikipedia（1527年のウェストミンスター条約）", "en": "Wikipedia (Treaty of Westminster (1527))" },
           "url": {
             "ja": "https://en.wikipedia.org/wiki/Treaty_of_Westminster_(1527)",
@@ -81,6 +88,7 @@
     { "id": "elizabeth_york", "role": {"ja": "王妃", "en": "Queen"}, "to": "1503-02-11" },
     { "id": "arthur_tudor", "role": {"ja": "王太子", "en": "Heir"}, "to": "1502-04-02" },
     { "id": "margaret_tudor", "role": {"ja": "王女", "en": "Princess"}, "to": "1503-08-07" },
+    { "id": "margaret_tudor", "role": {"ja": "亡命中", "en": "In exile"}, "from": "1515-09", "to": "1517-06-14" },
     { "id": "henry_viii", "role": {"ja": "王子", "en": "Prince"}, "to": "1509-04-20" },
     { "id": "henry_viii", "role": {"ja": "王", "en": "King"}, "from": "1509-04-21", "to": "1547-01-28" },
     { "id": "mary_tudor_france", "role": {"ja": "王女", "en": "Princess"}, "to": "1514-10-08" },
