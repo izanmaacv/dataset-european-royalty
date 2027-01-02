@@ -41,7 +41,11 @@
         "en": "Took the imperial title. Marriages of his children and grandchildren extended Habsburg lands."
       }
     },
-    { "from": "1519-01-12", "status": "dead", "summary": {"ja": "59歳で死去。", "en": "Died aged 59."} }
+    { "from": "1519-01-12", "status": "dead", "summary": {"ja": "59歳で死去。", "en": "Died aged 59."} },
+    {
+      "from": "1531",
+      "importance": "minor"
+    }
   ],
   "relations": [
     {

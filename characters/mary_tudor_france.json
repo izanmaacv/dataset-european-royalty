@@ -44,7 +44,11 @@
         "en": "Married Charles Brandon, Duke of Suffolk, soon after Louis's death."
       }
     },
-    { "from": "1533-06-25", "status": "dead", "summary": {"ja": "37歳で死去。", "en": "Died aged 37."} }
+    { "from": "1533-06-25", "status": "dead", "summary": {"ja": "37歳で死去。", "en": "Died aged 37."} },
+    {
+      "from": "1534",
+      "importance": "minor"
+    }
   ],
   "relations": [
     { "type": "child_of", "target": "henry_vii", "kind": "biological" },

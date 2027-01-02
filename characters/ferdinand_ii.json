@@ -41,6 +41,10 @@
       "from": "1516-01-23",
       "status": "dead",
       "summary": { "ja": "63歳で死去。孫のカールがスペインを継いだ。", "en": "Died aged 63. His grandson Charles inherited Spain." }
+    },
+    {
+      "from": "1556",
+      "importance": "minor"
     }
   ],
   "relations": [

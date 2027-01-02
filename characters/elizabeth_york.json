@@ -32,7 +32,11 @@
         "en": "Her marriage to Henry VII united the rival Yorkist and Lancastrian claims."
       }
     },
-    { "from": "1503-02-11", "status": "dead", "summary": {"ja": "37歳の誕生日に死去。", "en": "Died on her 37th birthday."} }
+    { "from": "1503-02-11", "status": "dead", "summary": {"ja": "37歳の誕生日に死去。", "en": "Died on her 37th birthday."} },
+    {
+      "from": "1548",
+      "importance": "minor"
+    }
   ],
   "relations": []
 }
