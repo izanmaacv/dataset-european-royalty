@@ -25,6 +25,8 @@
         "en": "The duchies of Jülich, Cleves and Berg formed a personal union."
       },
       "external_links": [
+        { "label": { "ja": "Wikipedia（クレーフェ公国）", "en": "Wikipedia (Duchy of Cleves)" }, "url": { "ja": "https://en.wikipedia.org/wiki/Duchy_of_Cleves", "en": "https://en.wikipedia.org/wiki/Duchy_of_Cleves" } },
+        { "label": { "ja": "Wikipedia（アン・オブ・クレーヴズ）", "en": "Wikipedia (Anne of Cleves)" }, "url": { "ja": "https://en.wikipedia.org/wiki/Anne_of_Cleves", "en": "https://en.wikipedia.org/wiki/Anne_of_Cleves" } },
         { "label": { "ja": "Wikipedia（ユーリヒ＝クレーフェ＝ベルク連合公国）", "en": "Wikipedia (United Duchies of Jülich-Cleves-Berg)" }, "url": { "ja": "https://en.wikipedia.org/wiki/United_Duchies_of_J%C3%BClich-Cleves-Berg", "en": "https://en.wikipedia.org/wiki/United_Duchies_of_J%C3%BClich-Cleves-Berg" } }
       ]
     }
