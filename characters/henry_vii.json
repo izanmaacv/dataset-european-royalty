@@ -39,6 +39,10 @@
       "from": "1509-04-21",
       "status": "dead",
       "summary": { "ja": "52歳で死去。次男のヘンリーが後を継いだ。", "en": "Died aged 52. His second son Henry succeeded him." }
+    },
+    {
+      "from": "1548",
+      "importance": "minor"
     }
   ],
   "relations": [

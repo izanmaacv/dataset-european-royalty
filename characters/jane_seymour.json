@@ -42,6 +42,10 @@
       "from": "1537-10-24",
       "status": "dead",
       "summary": { "ja": "エドワードを産んだ12日後に死去。", "en": "Died twelve days after giving birth to Edward." }
+    },
+    {
+      "from": "1554",
+      "importance": "minor"
     }
   ],
   "relations": [

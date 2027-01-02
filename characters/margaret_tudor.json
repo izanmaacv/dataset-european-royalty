@@ -42,7 +42,11 @@
       "from": "1514-08-04",
       "summary": { "ja": "アンガス伯と再婚し、やがて摂政の地位を失う。", "en": "Remarried, to the Earl of Angus, and went on to lose the regency." }
     },
-    { "from": "1541-10-18", "status": "dead", "summary": {"ja": "51歳で死去。", "en": "Died aged 51."} }
+    { "from": "1541-10-18", "status": "dead", "summary": {"ja": "51歳で死去。", "en": "Died aged 51."} },
+    {
+      "from": "1542",
+      "importance": "minor"
+    }
   ],
   "relations": [
     { "type": "child_of", "target": "henry_vii", "kind": "biological" },
