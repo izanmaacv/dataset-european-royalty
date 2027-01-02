@@ -17,8 +17,8 @@ This repository can also be used as a template for your own dataset.
 
 | Item | Value |
 |---|---|
-| Data format | `1.0` |
-| Compatible tool | `1.0.0` or later |
+| Data format | `1.4` |
+| Compatible tool | `1.8.0` or later |
 | Check | `node tools/dataset.mjs version` |
 | Pin a version | `?data=izanmaacv/dataset-european-royalty@<tag>` |
 
