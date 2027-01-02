@@ -42,10 +42,7 @@
       }
     },
     { "from": "1519-01-12", "status": "dead", "summary": {"ja": "59歳で死去。", "en": "Died aged 59."} },
-    {
-      "from": "1531",
-      "importance": "minor"
-    }
+    { "from": "1531", "importance": "minor" }
   ],
   "relations": [
     {

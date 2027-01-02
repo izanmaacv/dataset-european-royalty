@@ -77,10 +77,7 @@
       }
     },
     { "from": "1530-12-01", "status": "dead", "summary": {"ja": "50歳で死去。", "en": "Died aged 50."} },
-    {
-      "from": "1531",
-      "importance": "minor"
-    }
+    { "from": "1531", "importance": "minor" }
   ],
   "relations": [
     { "type": "child_of", "target": "maximilian_i", "kind": "biological" },

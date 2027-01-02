@@ -42,10 +42,7 @@
       "summary": { "ja": "結婚前後の男性関係を疑われ、王妃の称号を失って幽閉された。", "en": "Lost the title of queen and was confined over alleged affairs." }
     },
     { "from": "1542-02-13", "status": "dead", "summary": {"ja": "反逆罪で処刑された。", "en": "Executed for treason."} },
-    {
-      "from": "1548",
-      "importance": "minor"
-    }
+    { "from": "1548", "importance": "minor" }
   ],
   "relations": [
     { "type": "serves", "target": "anne_cleves", "from": "1540", "to": "1540" }
